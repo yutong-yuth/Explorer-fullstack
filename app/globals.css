@@ -1,0 +1,308 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  Explore design tokens (2026 refresh).
+  Neutral base so photography carries the colour.
+  Primary: deep pine-teal (#114B4E) - brand, links, selected states.
+  Sunset:  coral - the single call-to-action colour (Book, Search, Sign up).
+  Sand:    star ratings only.
+*/
+@layer base {
+  :root {
+    color-scheme: light;
+    --background: 0 0% 100%;
+    --foreground: 200 18% 10%;
+    --ink: 190 30% 8%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 200 18% 10%;
+
+    --primary: 180 62% 17%;
+    --primary-light: 178 55% 24%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 20% 96.5%;
+    --secondary-foreground: 200 18% 10%;
+
+    --sunset: 12 76% 50%;
+    --sunset-foreground: 0 0% 100%;
+    --destination-menu: 0 0% 100%;
+    --destination-menu-foreground: 200 18% 10%;
+    --destination-menu-muted: 210 8% 45%;
+
+    --sand: 40 90% 50%;
+
+    --muted: 210 20% 96.5%;
+    --muted-foreground: 210 8% 42%;
+
+    --destructive: 0 72% 48%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 16% 90%;
+    --input: 214 14% 86%;
+    --ring: 180 62% 17%;
+
+    --band: 186 42% 11%;
+
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    color-scheme: dark;
+    --background: 200 14% 6%;
+    --foreground: 0 0% 96%;
+    --card: 200 12% 9%;
+    --card-foreground: 0 0% 96%;
+    --primary: 176 50% 52%;
+    --primary-light: 176 50% 60%;
+    --primary-foreground: 200 14% 6%;
+    --destination-menu: 200 12% 9%;
+    --destination-menu-foreground: 0 0% 96%;
+    --destination-menu-muted: 210 6% 62%;
+    --secondary: 200 10% 13%;
+    --secondary-foreground: 0 0% 96%;
+    --muted: 200 10% 13%;
+    --muted-foreground: 210 6% 64%;
+    --border: 200 9% 17%;
+    --input: 200 9% 22%;
+    --ring: 176 50% 52%;
+    --band: 200 12% 9%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: var(--font-sans), "Inter", system-ui, sans-serif;
+    font-feature-settings: "cv11", "ss01";
+    text-rendering: optimizeLegibility;
+  }
+
+  html[lang="km"] body {
+    font-family: var(--font-battambang), "Khmer OS Battambang", "Battambang", "Khmer OS", "Leelawadee UI", sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-weight: 600;
+    letter-spacing: -0.022em;
+  }
+
+  h1 {
+    letter-spacing: -0.035em;
+  }
+
+  html[lang="km"] :is(h1, h2, h3, h4) {
+    letter-spacing: 0;
+  }
+
+  ::selection {
+    @apply bg-primary/20;
+  }
+
+  :focus-visible {
+    outline: 2px solid hsl(var(--ring));
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  .font-display {
+    font-weight: 600;
+    letter-spacing: -0.022em;
+  }
+
+  /* Dark band behind page titles (tours, FAQ, policies...). Flat, no decoration. */
+  .page-band {
+    background: hsl(var(--band));
+    color: #fff;
+  }
+
+  /* Section title + optional link, used across the public site. */
+  .section-eyebrow {
+    @apply text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground;
+  }
+}
+
+@layer utilities {
+  /* A white panel that keeps light-theme text, border and icon colours even in dark mode. */
+  .surface-light {
+    color-scheme: light;
+    --foreground: 200 18% 10%;
+    --primary: 180 62% 17%;
+    --primary-foreground: 0 0% 100%;
+    --muted-foreground: 210 8% 42%;
+    --border: 214 16% 90%;
+    --input: 214 14% 86%;
+  }
+  .container-prose {
+    max-width: 68ch;
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@keyframes auth-museum-approach {
+  from {
+    transform: scale(1.02) translate3d(0, 0, 0);
+  }
+  to {
+    transform: scale(1.12) translate3d(0, -1%, 0);
+  }
+}
+
+.auth-museum-motion {
+  animation: auth-museum-approach 12s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+@keyframes payment-background-drift {
+  from {
+    transform: scale(1.08) translate3d(-1.5%, -1%, 0);
+  }
+  to {
+    transform: scale(1.18) translate3d(1.5%, 1%, 0);
+  }
+}
+
+.payment-backdrop-overlay {
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.payment-backdrop-overlay::before {
+  position: absolute;
+  z-index: -1;
+  inset: -4%;
+  background: url("/images/auth-travel-background.jpg") center / cover no-repeat;
+  content: "";
+  opacity: 0.4;
+  filter: blur(12px);
+  animation: payment-background-drift 24s ease-in-out infinite alternate;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .auth-museum-motion {
+    animation: none;
+    transform: scale(1.02);
+    will-change: auto;
+  }
+
+  .payment-backdrop-overlay::before {
+    animation: none;
+    transform: scale(1.08);
+  }
+}
+
+/* Booking invoices print as a small receipt-style slip (80 mm wide, like a till
+   receipt) instead of an A4 page. Period invoices keep the default A4 page. */
+@page receipt {
+  size: 80mm 165mm;
+  margin: 5mm;
+}
+
+.invoice-receipt,
+body:has(.invoice-receipt) {
+  /* On the body too, so nothing else on the page starts a second, A4-sized page. */
+  page: receipt;
+}
+
+.scrollbar-hidden {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.scrollbar-hidden::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes popular-destinations-flow {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.popular-destinations-track {
+  animation: popular-destinations-flow 36s linear infinite;
+}
+
+.popular-tours-track {
+  animation: popular-tours-flow 36s linear infinite;
+}
+
+@keyframes popular-tours-flow {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.popular-destinations-marquee:hover .popular-destinations-track,
+.popular-destinations-marquee:focus-within .popular-destinations-track,
+.popular-destinations-marquee:hover .popular-tours-track,
+.popular-destinations-marquee:focus-within .popular-tours-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .popular-destinations-marquee {
+    overflow-x: auto;
+  }
+
+  .popular-destinations-track,
+  .popular-tours-track {
+    animation: none;
+  }
+
+  /* No scrolling, so the repeated copy of the cards is not needed. */
+  .marquee-copy {
+    display: none;
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* Admin area polish: applies to every admin page through .admin-shell */
+/* ------------------------------------------------------------------ */
+.admin-shell main h1.font-display {
+  letter-spacing: -0.02em;
+}
+.admin-shell main :where(div):has(> table) {
+  background: hsl(var(--card));
+  box-shadow: 0 1px 2px hsl(210 20% 20% / 0.04);
+}
+.admin-shell main thead {
+  background: hsl(var(--secondary));
+}
+/* Narrow screens scroll admin tables sideways; keep headers and codes on one line
+   instead of squeezing them into a tall, word-per-line column. */
+.admin-shell main thead th,
+.admin-shell main td.font-mono {
+  white-space: nowrap;
+}
+.admin-shell main thead th {
+  color: hsl(var(--muted-foreground));
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+.admin-shell main tbody tr {
+  transition: background-color 0.15s ease;
+}
+.admin-shell main tbody tr:hover {
+  background: hsl(var(--secondary) / 0.6);
+}
+.admin-shell main :where(.rounded-2xl.border.bg-card, .rounded-xl.border.bg-card) {
+  box-shadow: 0 1px 2px hsl(210 20% 20% / 0.04);
+}

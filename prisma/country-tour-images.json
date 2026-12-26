@@ -1,0 +1,1588 @@
+{
+  "Antarctic_Peninsula": null,
+  "Lemaire_Channel": null,
+  "Gentoo_penguin": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Gentoo_Penguin.png/1920px-Gentoo_Penguin.png",
+    "file": "Gentoo_Penguin.png",
+    "artist": "Nrg800",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Gentoo_Penguin.png"
+  },
+  "Nelson's_Dockyard": null,
+  "Shirley_Heights": null,
+  "Antigua": null,
+  "Perito_Moreno_Glacier": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Perito_Moreno_Glacier_2023.jpg/1920px-Perito_Moreno_Glacier_2023.jpg",
+    "file": "Perito_Moreno_Glacier_2023.jpg",
+    "artist": "Fernando",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Perito_Moreno_Glacier_2023.jpg"
+  },
+  "Mount_Fitz_Roy": null,
+  "El_Chaltén": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/El_Chalt%C3%A9n.jpg/1920px-El_Chalt%C3%A9n.jpg",
+    "file": "El_Chaltén.jpg",
+    "artist": "David",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:El_Chalt%C3%A9n.jpg"
+  },
+  "Hallstatt": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Hallstatt_-_Zentrum_.JPG/1920px-Hallstatt_-_Zentrum_.JPG",
+    "file": "Hallstatt_-_Zentrum_.JPG",
+    "artist": "C.Stadler/Bwag",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Hallstatt_-_Zentrum_.JPG"
+  },
+  "Hohensalzburg_Fortress": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Salzburg_-_Festung_Hohensalzburg.JPG/1920px-Salzburg_-_Festung_Hohensalzburg.JPG",
+    "file": "Salzburg_-_Festung_Hohensalzburg.JPG",
+    "artist": "C.Stadler/Bwag",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Salzburg_-_Festung_Hohensalzburg.JPG"
+  },
+  "Salzburg": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Salzburg_%2848489551981%29.jpg/1920px-Salzburg_%2848489551981%29.jpg",
+    "file": "Salzburg_(48489551981).jpg",
+    "artist": "Jorge Franganillo",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Salzburg_(48489551981).jpg"
+  },
+  "Exuma": null,
+  "Pig_Beach": null,
+  "Nassau,_Bahamas": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Nassau%2C_Bahamas_aerial_view_%28cropped%29.jpg/1920px-Nassau%2C_Bahamas_aerial_view_%28cropped%29.jpg",
+    "file": "Nassau,_Bahamas_aerial_view_(cropped).jpg",
+    "artist": "Quintin Soloviev",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Nassau,_Bahamas_aerial_view_(cropped).jpg"
+  },
+  "Qal'at_al-Bahrain": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bahrain_Fort_March_2015.JPG/1920px-Bahrain_Fort_March_2015.JPG",
+    "file": "Bahrain_Fort_March_2015.JPG",
+    "artist": "Martin Falbisoner",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Bahrain_Fort_March_2015.JPG"
+  },
+  "Al_Fateh_Grand_Mosque": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/AlFatehMosque.jpg/1920px-AlFatehMosque.jpg",
+    "file": "AlFatehMosque.jpg",
+    "artist": "XIDME",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:AlFatehMosque.jpg"
+  },
+  "Bahrain_World_Trade_Center": null,
+  "Sundarbans": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Save_the_sundarbans_20.jpg/1920px-Save_the_sundarbans_20.jpg",
+    "file": "Save_the_sundarbans_20.jpg",
+    "artist": "Shihabur Rahman",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Save_the_sundarbans_20.jpg"
+  },
+  "Sixty_Dome_Mosque": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Sixty_Dome_Mosque%2CBagerhat.jpg/1920px-Sixty_Dome_Mosque%2CBagerhat.jpg",
+    "file": "Sixty_Dome_Mosque,Bagerhat.jpg",
+    "artist": "মোয়ায মাহমুদ",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Sixty_Dome_Mosque,Bagerhat.jpg"
+  },
+  "Ahsan_Manzil": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Ahsan_Manzil-Front_View.jpg/1920px-Ahsan_Manzil-Front_View.jpg",
+    "file": "Ahsan_Manzil-Front_View.jpg",
+    "artist": "Mahbub Hossain Shaheed (mahosha)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Ahsan_Manzil-Front_View.jpg"
+  },
+  "Harrison's_Cave": null,
+  "Bathsheba,_Barbados": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Bathsheba%2C_Barbados_08.jpg/1920px-Bathsheba%2C_Barbados_08.jpg",
+    "file": "Bathsheba,_Barbados_08.jpg",
+    "artist": "Postdlf",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Bathsheba,_Barbados_08.jpg"
+  },
+  "Bridgetown": null,
+  "Markt_(Bruges)": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Bruges_Market_Square_and_Belfry.jpg/1920px-Bruges_Market_Square_and_Belfry.jpg",
+    "file": "Bruges_Market_Square_and_Belfry.jpg",
+    "artist": "Wolfgang Staudt [1]",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Bruges_Market_Square_and_Belfry.jpg"
+  },
+  "Grand-Place": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Grand-Place%2C_Brussels_-_panorama%2C_June_2018.jpg/1920px-Grand-Place%2C_Brussels_-_panorama%2C_June_2018.jpg",
+    "file": "Grand-Place,_Brussels_-_panorama,_June_2018.jpg",
+    "artist": "Celuici",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Grand-Place,_Brussels_-_panorama,_June_2018.jpg"
+  },
+  "Gravensteen": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Gent_Gravensteen_R01.jpg/1920px-Gent_Gravensteen_R01.jpg",
+    "file": "Gent_Gravensteen_R01.jpg",
+    "artist": "Marc Ryckaert (MJJR)",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Gent_Gravensteen_R01.jpg"
+  },
+  "Great_Blue_Hole": null,
+  "Xunantunich": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Xunantunich_Belize_1_19.jpg/1920px-Xunantunich_Belize_1_19.jpg",
+    "file": "Xunantunich_Belize_1_19.jpg",
+    "artist": "Denis Barthel",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Xunantunich_Belize_1_19.jpg"
+  },
+  "Caye_Caulker": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Belize_Caye_Caulker-221.jpg/1920px-Belize_Caye_Caulker-221.jpg",
+    "file": "Belize_Caye_Caulker-221.jpg",
+    "artist": "Dronepicr",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Belize_Caye_Caulker-221.jpg"
+  },
+  "Paro_Taktsang": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Paro_Taktsang%2C_Bhutan_%28edited%29.jpg/1920px-Paro_Taktsang%2C_Bhutan_%28edited%29.jpg",
+    "file": "Paro_Taktsang,_Bhutan_(edited).jpg",
+    "artist": "Original: Nina R from Africa Derivative work: UnpetitproleX",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang,_Bhutan_(edited).jpg"
+  },
+  "Punakha_Dzong": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Punakha_Dzong%2C_Bhutan_02.jpg/1920px-Punakha_Dzong%2C_Bhutan_02.jpg",
+    "file": "Punakha_Dzong,_Bhutan_02.jpg",
+    "artist": "Bernard Gagnon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Punakha_Dzong,_Bhutan_02.jpg"
+  },
+  "Dochula_Pass": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Druk_Wangyal_Chortens%2C_Bhutan_01.jpg/1920px-Druk_Wangyal_Chortens%2C_Bhutan_01.jpg",
+    "file": "Druk_Wangyal_Chortens,_Bhutan_01.jpg",
+    "artist": "Bernard Gagnon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Druk_Wangyal_Chortens,_Bhutan_01.jpg"
+  },
+  "Salar_de_Uyuni": null,
+  "Laguna_Colorada": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Laguna_Colorada_%2815764090609%29.jpg/1920px-Laguna_Colorada_%2815764090609%29.jpg",
+    "file": "Laguna_Colorada_(15764090609).jpg",
+    "artist": "madras91",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Laguna_Colorada_(15764090609).jpg"
+  },
+  "Isla_Incahuasi": null,
+  "Okavango_Delta": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Okavango_Delta%2C_Botswana1.jpg/1920px-Okavango_Delta%2C_Botswana1.jpg",
+    "file": "Okavango_Delta,_Botswana1.jpg",
+    "artist": "Joachim Huber",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Okavango_Delta,_Botswana1.jpg"
+  },
+  "Chobe_National_Park": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Gnus_zebras_chobe_national_park.jpg/1920px-Gnus_zebras_chobe_national_park.jpg",
+    "file": "Gnus_zebras_chobe_national_park.jpg",
+    "artist": "Gorgo",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Gnus_zebras_chobe_national_park.jpg"
+  },
+  "Moremi_Game_Reserve": null,
+  "Christ_the_Redeemer_(statue)": null,
+  "Sugarloaf_Mountain": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/P%C3%A3o_de_A%C3%A7ucar_-_Sugarloaf_Mountain_-_Zuckerhut_-_2022.jpg/1920px-P%C3%A3o_de_A%C3%A7ucar_-_Sugarloaf_Mountain_-_Zuckerhut_-_2022.jpg",
+    "file": "Pão_de_Açucar_-_Sugarloaf_Mountain_-_Zuckerhut_-_2022.jpg",
+    "artist": "Arne Müseler",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:P%C3%A3o_de_A%C3%A7ucar_-_Sugarloaf_Mountain_-_Zuckerhut_-_2022.jpg"
+  },
+  "Iguaçu_Falls": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Aerial_Foz_de_Igua%C3%A7u_26_Nov_2005.jpg",
+    "file": "Aerial_Foz_de_Iguaçu_26_Nov_2005.jpg",
+    "artist": "Mariordo (Mario Roberto Durán Ortiz)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Aerial_Foz_de_Igua%C3%A7u_26_Nov_2005.jpg"
+  },
+  "Torres_del_Paine_National_Park": null,
+  "Grey_Glacier": null,
+  "Puerto_Natales": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/IMG_1884Puerto_Natales.jpg/1920px-IMG_1884Puerto_Natales.jpg",
+    "file": "IMG_1884Puerto_Natales.jpg",
+    "artist": "ravas51",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:IMG_1884Puerto_Natales.jpg"
+  },
+  "Cartagena,_Colombia": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Museo_Naval_del_Caribe.JPG/1920px-Museo_Naval_del_Caribe.JPG",
+    "file": "Museo_Naval_del_Caribe.JPG",
+    "artist": "Sgonzalezb",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Museo_Naval_del_Caribe.JPG"
+  },
+  "Cocora_Valley": null,
+  "Salento,_Quindío": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/View_of_Salento%2C_Colombia_01.jpg/1920px-View_of_Salento%2C_Colombia_01.jpg",
+    "file": "View_of_Salento,_Colombia_01.jpg",
+    "artist": "Bernard Gagnon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:View_of_Salento,_Colombia_01.jpg"
+  },
+  "Arenal_Volcano": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Arenal_volcano_%2870785p%29_%28cropped%29.jpg/1920px-Arenal_volcano_%2870785p%29_%28cropped%29.jpg",
+    "file": "Arenal_volcano_(70785p)_(cropped).jpg",
+    "artist": "Rhododendrites",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Arenal_volcano_(70785p)_(cropped).jpg"
+  },
+  "Monteverde_Cloud_Forest_Reserve": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Monteverde_bosque.jpg/1920px-Monteverde_bosque.jpg",
+    "file": "Monteverde_bosque.jpg",
+    "artist": "Haakon S. Krohn",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Monteverde_bosque.jpg"
+  },
+  "Manuel_Antonio_National_Park": null,
+  "Dubrovnik": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/The_walls_of_the_fortress_and_View_of_the_old_city._panorama.jpg/1920px-The_walls_of_the_fortress_and_View_of_the_old_city._panorama.jpg",
+    "file": "The_walls_of_the_fortress_and_View_of_the_old_city._panorama.jpg",
+    "artist": "Zysko serhii",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:The_walls_of_the_fortress_and_View_of_the_old_city._panorama.jpg"
+  },
+  "Diocletian's_Palace": null,
+  "Krka_National_Park": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Krkawatervallen.jpg/1920px-Krkawatervallen.jpg",
+    "file": "Krkawatervallen.jpg",
+    "artist": "Rkoster",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Krkawatervallen.jpg"
+  },
+  "El_Capitolio": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/El_Capitolio_Havana_Cuba.jpg/1920px-El_Capitolio_Havana_Cuba.jpg",
+    "file": "El_Capitolio_Havana_Cuba.jpg",
+    "artist": "Nigel Pacquette",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:El_Capitolio_Havana_Cuba.jpg"
+  },
+  "Viñales_Valley": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Vi%C3%B1ales_Valley.jpg/1920px-Vi%C3%B1ales_Valley.jpg",
+    "file": "Viñales_Valley.jpg",
+    "artist": "Severin.stalder",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Vi%C3%B1ales_Valley.jpg"
+  },
+  "Trinidad,_Cuba": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Trinidad_in_Kuba.jpg/1920px-Trinidad_in_Kuba.jpg",
+    "file": "Trinidad_in_Kuba.jpg",
+    "artist": "Schwarzenfelder",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Trinidad_in_Kuba.jpg"
+  },
+  "Charles_Bridge": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Prague_07-2016_view_from_Lesser_Town_Tower_of_Charles_Bridge_img3.jpg/1920px-Prague_07-2016_view_from_Lesser_Town_Tower_of_Charles_Bridge_img3.jpg",
+    "file": "Prague_07-2016_view_from_Lesser_Town_Tower_of_Charles_Bridge_img3.jpg",
+    "artist": "A.Savin",
+    "license": "FAL",
+    "licenseUrl": "http://artlibre.org/licence/lal/en",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Prague_07-2016_view_from_Lesser_Town_Tower_of_Charles_Bridge_img3.jpg"
+  },
+  "Prague_Castle": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Karl%C5%AFv_most_Praha%2C_Star%C3%A9_M%C4%9Bsto_20170810_007.jpg/1920px-Karl%C5%AFv_most_Praha%2C_Star%C3%A9_M%C4%9Bsto_20170810_007.jpg",
+    "file": "Karlův_most_Praha,_Staré_Město_20170810_007.jpg",
+    "artist": "Tilman2007",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Karl%C5%AFv_most_Praha,_Star%C3%A9_M%C4%9Bsto_20170810_007.jpg"
+  },
+  "Český_Krumlov": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Blick_auf_das_Stadtzentrum_von_Krumau_%282026%29.jpg/1920px-Blick_auf_das_Stadtzentrum_von_Krumau_%282026%29.jpg",
+    "file": "Blick_auf_das_Stadtzentrum_von_Krumau_(2026).jpg",
+    "artist": "DominikCK1999",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Blick_auf_das_Stadtzentrum_von_Krumau_(2026).jpg"
+  },
+  "Nyhavn": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/The_Nyhavn_Canal_3.jpg/1920px-The_Nyhavn_Canal_3.jpg",
+    "file": "The_Nyhavn_Canal_3.jpg",
+    "artist": "European Commission",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Nyhavn_Canal_3.jpg"
+  },
+  "Kronborg": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Kronborg_April_2026_10.jpg/1920px-Kronborg_April_2026_10.jpg",
+    "file": "Kronborg_April_2026_10.jpg",
+    "artist": "ArildV",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Kronborg_April_2026_10.jpg"
+  },
+  "Frederiksborg_Palace": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Frederiksborg_Castle_and_boat_crop.jpg/1920px-Frederiksborg_Castle_and_boat_crop.jpg",
+    "file": "Frederiksborg_Castle_and_boat_crop.jpg",
+    "artist": "Casper Moller from London, United Kingdom",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Frederiksborg_Castle_and_boat_crop.jpg"
+  },
+  "Saona_Island": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Saona_Island_December_2020.jpg/1920px-Saona_Island_December_2020.jpg",
+    "file": "Saona_Island_December_2020.jpg",
+    "artist": "Danu Widjajanto",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Saona_Island_December_2020.jpg"
+  },
+  "Ciudad_Colonial_(Santo_Domingo)": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Calle_las_Damas%2C_Santo_Domingo%2C_Zona_Colonial.jpg/1920px-Calle_las_Damas%2C_Santo_Domingo%2C_Zona_Colonial.jpg",
+    "file": "Calle_las_Damas,_Santo_Domingo,_Zona_Colonial.jpg",
+    "artist": "Desox7x",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Calle_las_Damas,_Santo_Domingo,_Zona_Colonial.jpg"
+  },
+  "Punta_Cana": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Club_Med_%28Punta_Cana%29.jpg/1920px-Club_Med_%28Punta_Cana%29.jpg",
+    "file": "Club_Med_(Punta_Cana).jpg",
+    "artist": "Ila Mae Thie",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Club_Med_(Punta_Cana).jpg"
+  },
+  "Galápagos_Islands": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Lobo_marino_%28Zalophus_californianus_wollebaeki%29%2C_Punta_Pitt%2C_isla_de_San_Crist%C3%B3bal%2C_islas_Gal%C3%A1pagos%2C_Ecuador%2C_2015-07-24%2C_DD_11.JPG/1920px-Lobo_marino_%28Zalophus_californianus_wollebaeki%29%2C_Punta_Pitt%2C_isla_de_San_Crist%C3%B3bal%2C_islas_Gal%C3%A1pagos%2C_Ecuador%2C_2015-07-24%2C_DD_11.JPG",
+    "file": "Lobo_marino_(Zalophus_californianus_wollebaeki),_Punta_Pitt,_isla_de_San_Cristóbal,_islas_Galápagos,_Ecuador,_2015-07-24,_DD_11.JPG",
+    "artist": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Lobo_marino_(Zalophus_californianus_wollebaeki),_Punta_Pitt,_isla_de_San_Crist%C3%B3bal,_islas_Gal%C3%A1pagos,_Ecuador,_2015-07-24,_DD_11.JPG"
+  },
+  "Galápagos_tortoise": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Galapagos_giant_tortoise_Geochelone_elephantopus.jpg/1920px-Galapagos_giant_tortoise_Geochelone_elephantopus.jpg",
+    "file": "Galapagos_giant_tortoise_Geochelone_elephantopus.jpg",
+    "artist": "Mfield, Matthew Field, http://www.photography.mattfield.com",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Galapagos_giant_tortoise_Geochelone_elephantopus.jpg"
+  },
+  "Bartolomé_Island": null,
+  "Giza_pyramid_complex": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Pyramids_of_the_Giza_Necropolis.jpg/1920px-Pyramids_of_the_Giza_Necropolis.jpg",
+    "file": "Pyramids_of_the_Giza_Necropolis.jpg",
+    "artist": "KennyOMG",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Pyramids_of_the_Giza_Necropolis.jpg"
+  },
+  "Karnak": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Temple_de_Louxor_68.jpg/1920px-Temple_de_Louxor_68.jpg",
+    "file": "Temple_de_Louxor_68.jpg",
+    "artist": "René Hourdry",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Temple_de_Louxor_68.jpg"
+  },
+  "Valley_of_the_Kings": null,
+  "Santa_Ana_Volcano": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Santa_Ana_Volcano.USAF.C-130.1.jpg",
+    "file": "Santa_Ana_Volcano.USAF.C-130.1.jpg",
+    "artist": "Unknown",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Santa_Ana_Volcano.USAF.C-130.1.jpg"
+  },
+  "Lake_Coatepeque": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/LakeCoatepequeElSalvador_%28cropped%29.jpg",
+    "file": "LakeCoatepequeElSalvador_(cropped).jpg",
+    "artist": "European Union, Copernicus Sentinel-2 imagery",
+    "license": "Attribution",
+    "licenseUrl": null,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:LakeCoatepequeElSalvador_(cropped).jpg"
+  },
+  "Joya_de_Cerén": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/ES_Joya_Ceren_05_2012_Estructura_9_Area_2_Tamazcal_wide_angle_1479.JPG/1920px-ES_Joya_Ceren_05_2012_Estructura_9_Area_2_Tamazcal_wide_angle_1479.JPG",
+    "file": "ES_Joya_Ceren_05_2012_Estructura_9_Area_2_Tamazcal_wide_angle_1479.JPG",
+    "artist": "Mariordo (Mario Roberto Duran Ortiz)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:ES_Joya_Ceren_05_2012_Estructura_9_Area_2_Tamazcal_wide_angle_1479.JPG"
+  },
+  "Church_of_Saint_George,_Lalibela": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Lalibela%2C_san_giorgio%2C_esterno_24.jpg/1920px-Lalibela%2C_san_giorgio%2C_esterno_24.jpg",
+    "file": "Lalibela,_san_giorgio,_esterno_24.jpg",
+    "artist": "Sailko",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Lalibela,_san_giorgio,_esterno_24.jpg"
+  },
+  "Simien_Mountains_National_Park": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Semien_Mountains_9.jpg",
+    "file": "Semien_Mountains_9.jpg",
+    "artist": "Hulivili",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Semien_Mountains_9.jpg"
+  },
+  "Fasil_Ghebbi": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Fasilides_Palace_01.jpg/1920px-Fasilides_Palace_01.jpg",
+    "file": "Fasilides_Palace_01.jpg",
+    "artist": "Bernard Gagnon",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Fasilides_Palace_01.jpg"
+  },
+  "Mamanuca_Islands": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Mamanuca.jpg",
+    "file": "Mamanuca.jpg",
+    "artist": "American at German Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Mamanuca.jpg"
+  },
+  "Yasawa_Islands": null,
+  "Sigatoka_Sand_Dunes_National_Park": null,
+  "Aurora": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Aurora_borealis_over_Eielson_Air_Force_Base%2C_Alaska.jpg/1920px-Aurora_borealis_over_Eielson_Air_Force_Base%2C_Alaska.jpg",
+    "file": "Aurora_borealis_over_Eielson_Air_Force_Base,_Alaska.jpg",
+    "artist": "United States Air Force photo by Senior Airman Joshua Strang",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Aurora_borealis_over_Eielson_Air_Force_Base,_Alaska.jpg"
+  },
+  "Rovaniemi": null,
+  "Saariselkä": null,
+  "Neuschwanstein_Castle": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Schloss_Neuschwanstein_%2845_mm%29.jpg/1920px-Schloss_Neuschwanstein_%2845_mm%29.jpg",
+    "file": "Schloss_Neuschwanstein_(45_mm).jpg",
+    "artist": "AuHaidhausen",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Schloss_Neuschwanstein_(45_mm).jpg"
+  },
+  "Rothenburg_ob_der_Tauber": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Rothenburg_BW_4.JPG/1920px-Rothenburg_BW_4.JPG",
+    "file": "Rothenburg_BW_4.JPG",
+    "artist": "Berthold Werner",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Rothenburg_BW_4.JPG"
+  },
+  "Marienplatz": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Rathaus_and_Marienplatz_from_Peterskirche_-_August_2006.jpg/1920px-Rathaus_and_Marienplatz_from_Peterskirche_-_August_2006.jpg",
+    "file": "Rathaus_and_Marienplatz_from_Peterskirche_-_August_2006.jpg",
+    "artist": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Rathaus_and_Marienplatz_from_Peterskirche_-_August_2006.jpg"
+  },
+  "Cape_Coast_Castle": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Cape_Coast_Castle%2C_Cape_Coast%2C_Ghana.JPG",
+    "file": "Cape_Coast_Castle,_Cape_Coast,_Ghana.JPG",
+    "artist": "Rjruiziii",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Cape_Coast_Castle,_Cape_Coast,_Ghana.JPG"
+  },
+  "Kakum_National_Park": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Kakum.jpg",
+    "file": "Kakum.jpg",
+    "artist": "Original uploader was Chiappinik at it.wikipedia",
+    "license": "CC BY 2.5 it",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5/it/deed.en",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Kakum.jpg"
+  },
+  "Elmina_Castle": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Elmina_Castle_-_Ghana.jpg/1920px-Elmina_Castle_-_Ghana.jpg",
+    "file": "Elmina_Castle_-_Ghana.jpg",
+    "artist": "Damien Halleux Radermecker",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Elmina_Castle_-_Ghana.jpg"
+  },
+  "Oia,_Greece": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Oia_sunset_-_panoramio_%282%29.jpg/1920px-Oia_sunset_-_panoramio_%282%29.jpg",
+    "file": "Oia_sunset_-_panoramio_(2).jpg",
+    "artist": "TomasEE",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Oia_sunset_-_panoramio_(2).jpg"
+  },
+  "Acropolis_of_Athens": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg/1920px-1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg",
+    "file": "1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg",
+    "artist": "Giles Laurent",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg"
+  },
+  "Santorini": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/2011_Dimos_Thiras.png/1920px-2011_Dimos_Thiras.png",
+    "file": "2011_Dimos_Thiras.png",
+    "artist": "Pitichinaccio",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:2011_Dimos_Thiras.png"
+  },
+  "Tikal": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Tikal_3.jpg/1920px-Tikal_3.jpg",
+    "file": "Tikal_3.jpg",
+    "artist": "Mundo Maya",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tikal_3.jpg"
+  },
+  "Lake_Atitlán": null,
+  "Antigua_Guatemala": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Antigua_-_Arco.jpg/1920px-Antigua_-_Arco.jpg",
+    "file": "Antigua_-_Arco.jpg",
+    "artist": "Juan Francisco",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Antigua_-_Arco.jpg"
+  },
+  "Roatán": null,
+  "Copán": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Copan_sculpture.jpg",
+    "file": "Copan_sculpture.jpg",
+    "artist": "Adalberto Hernandez Vega from Copan Ruinas, Honduras",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Copan_sculpture.jpg"
+  },
+  "Bay_Islands_Department": null,
+  "Hungarian_Parliament_Building": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Hungarian_Parliament_Building_from_across_the_Danube%2C_2025-01-11.jpg/1920px-Hungarian_Parliament_Building_from_across_the_Danube%2C_2025-01-11.jpg",
+    "file": "Hungarian_Parliament_Building_from_across_the_Danube,_2025-01-11.jpg",
+    "artist": "Kilyann Le Hen",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Hungarian_Parliament_Building_from_across_the_Danube,_2025-01-11.jpg"
+  },
+  "Széchenyi_thermal_bath": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Budapest_Sz%C3%A9chenyi_Baths_R02.jpg/1920px-Budapest_Sz%C3%A9chenyi_Baths_R02.jpg",
+    "file": "Budapest_Széchenyi_Baths_R02.jpg",
+    "artist": "Marc Ryckaert (MJJR)",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Budapest_Sz%C3%A9chenyi_Baths_R02.jpg"
+  },
+  "Fisherman's_Bastion": null,
+  "Skógafoss": null,
+  "Jökulsárlón": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/J%C3%B6kuls%C3%A1rl%C3%B3n_lagoon_in_southeastern_Iceland.jpg/1920px-J%C3%B6kuls%C3%A1rl%C3%B3n_lagoon_in_southeastern_Iceland.jpg",
+    "file": "Jökulsárlón_lagoon_in_southeastern_Iceland.jpg",
+    "artist": "Molechaser",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:J%C3%B6kuls%C3%A1rl%C3%B3n_lagoon_in_southeastern_Iceland.jpg"
+  },
+  "Gullfoss": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Gullfoss_from_the_Air_%28cropped%29.jpg",
+    "file": "Gullfoss_from_the_Air_(cropped).jpg",
+    "artist": "Nickspix",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Gullfoss_from_the_Air_(cropped).jpg"
+  },
+  "Taj_Mahal": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Taj_Mahal_%28Edited%29.jpeg/1920px-Taj_Mahal_%28Edited%29.jpeg",
+    "file": "Taj_Mahal_(Edited).jpeg",
+    "artist": "Yann; edited by Jim Carter",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_(Edited).jpeg"
+  },
+  "Hawa_Mahal": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg/1920px-East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg",
+    "file": "East_facade_Hawa_Mahal_Jaipur_from_ground_level_(July_2022)_-_img_01.jpg",
+    "artist": "Chainwit.",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:East_facade_Hawa_Mahal_Jaipur_from_ground_level_(July_2022)_-_img_01.jpg"
+  },
+  "Amer_Fort": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/20191219_Fort_Amber%2C_Amer%2C_Jaipur_0955_9481.jpg/1920px-20191219_Fort_Amber%2C_Amer%2C_Jaipur_0955_9481.jpg",
+    "file": "20191219_Fort_Amber,_Amer,_Jaipur_0955_9481.jpg",
+    "artist": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:20191219_Fort_Amber,_Amer,_Jaipur_0955_9481.jpg"
+  },
+  "Cliffs_of_Moher": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Cliffs-Of-Moher-OBriens-From-South.JPG/1920px-Cliffs-Of-Moher-OBriens-From-South.JPG",
+    "file": "Cliffs-Of-Moher-OBriens-From-South.JPG",
+    "artist": "Bjørn Christian Tørrissen",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Cliffs-Of-Moher-OBriens-From-South.JPG"
+  },
+  "Dingle_Peninsula": null,
+  "Ring_of_Kerry": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Atlantic_Ocean%2C_Ring_of_Kerry_%28506559%29_%2827964189752%29.jpg/1920px-Atlantic_Ocean%2C_Ring_of_Kerry_%28506559%29_%2827964189752%29.jpg",
+    "file": "Atlantic_Ocean,_Ring_of_Kerry_(506559)_(27964189752).jpg",
+    "artist": "Robert Linsdell from St. Andrews, Canada",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Atlantic_Ocean,_Ring_of_Kerry_(506559)_(27964189752).jpg"
+  },
+  "Old_City_(Jerusalem)": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/2014-06_East_Jerusalem_090_%2814936890061%29.jpg/1920px-2014-06_East_Jerusalem_090_%2814936890061%29.jpg",
+    "file": "2014-06_East_Jerusalem_090_(14936890061).jpg",
+    "artist": "Edmund Gall",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:2014-06_East_Jerusalem_090_(14936890061).jpg"
+  },
+  "Masada": null,
+  "Dead_Sea": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Dead_Sea_beach_00.JPG/1920px-Dead_Sea_beach_00.JPG",
+    "file": "Dead_Sea_beach_00.JPG",
+    "artist": "لا روسا",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Dead_Sea_beach_00.JPG"
+  },
+  "Dunn's_River_Falls": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Dunns_River_Falls_climb.JPG/1920px-Dunns_River_Falls_climb.JPG",
+    "file": "Dunns_River_Falls_climb.JPG",
+    "artist": "Breakyunit at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Dunns_River_Falls_climb.JPG"
+  },
+  "Seven_Mile_Beach,_Jamaica": null,
+  "Blue_Mountains_(Jamaica)": null,
+  "Petra": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Al_Deir_Petra.JPG/1920px-Al_Deir_Petra.JPG",
+    "file": "Al_Deir_Petra.JPG",
+    "artist": "Azurfrog",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Deir_Petra.JPG"
+  },
+  "Wadi_Rum": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Mountain_in_Wadi_Rum%2C_Jordan.jpg/1920px-Mountain_in_Wadi_Rum%2C_Jordan.jpg",
+    "file": "Mountain_in_Wadi_Rum,_Jordan.jpg",
+    "artist": "Daniel Case",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Mountain_in_Wadi_Rum,_Jordan.jpg"
+  },
+  "Jerash": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Oval_Plaza_%28Forum_Romanum%2C_Gerasa_-_Jerash%2C_Jordan%29_-_%D8%B3%D8%A7%D8%AD%D8%A9_%D8%A7%D9%84%D9%86%D8%AF%D9%88%D8%A9%2C_%D8%AC%D8%B1%D8%B4.jpg/1920px-Oval_Plaza_%28Forum_Romanum%2C_Gerasa_-_Jerash%2C_Jordan%29_-_%D8%B3%D8%A7%D8%AD%D8%A9_%D8%A7%D9%84%D9%86%D8%AF%D9%88%D8%A9%2C_%D8%AC%D8%B1%D8%B4.jpg",
+    "file": "Oval_Plaza_(Forum_Romanum,_Gerasa_-_Jerash,_Jordan)_-_ساحة_الندوة,_جرش.jpg",
+    "artist": "Petar Milošević",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Oval_Plaza_(Forum_Romanum,_Gerasa_-_Jerash,_Jordan)_-_%D8%B3%D8%A7%D8%AD%D8%A9_%D8%A7%D9%84%D9%86%D8%AF%D9%88%D8%A9,_%D8%AC%D8%B1%D8%B4.jpg"
+  },
+  "Maasai_Mara": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Sunset_and_clouds_over_Maasai_Mara_savanna_landscape%2C_Kenya.jpg/1920px-Sunset_and_clouds_over_Maasai_Mara_savanna_landscape%2C_Kenya.jpg",
+    "file": "Sunset_and_clouds_over_Maasai_Mara_savanna_landscape,_Kenya.jpg",
+    "artist": "Daniel Case",
+    "license": "GFDL",
+    "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Sunset_and_clouds_over_Maasai_Mara_savanna_landscape,_Kenya.jpg"
+  },
+  "Amboseli_National_Park": null,
+  "Lake_Nakuru": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Lake-Nakuru-Baboon-Hill-View.JPG/1920px-Lake-Nakuru-Baboon-Hill-View.JPG",
+    "file": "Lake-Nakuru-Baboon-Hill-View.JPG",
+    "artist": "Bjørn Christian Tørrissen",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Lake-Nakuru-Baboon-Hill-View.JPG"
+  },
+  "Kuang_Si_Falls": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/The_river_of_Kuang_si_waterfalls.jpg",
+    "file": "The_river_of_Kuang_si_waterfalls.jpg",
+    "artist": "NruasPaoYPP",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:The_river_of_Kuang_si_waterfalls.jpg"
+  },
+  "Wat_Xieng_Thong": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Temple_Wat_Xieng_Thong_-_Luang_Prabang_-_Laos.jpg/1920px-Temple_Wat_Xieng_Thong_-_Luang_Prabang_-_Laos.jpg",
+    "file": "Temple_Wat_Xieng_Thong_-_Luang_Prabang_-_Laos.jpg",
+    "artist": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Temple_Wat_Xieng_Thong_-_Luang_Prabang_-_Laos.jpg"
+  },
+  "Luang_Prabang": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Phou_si_Luang_Prabang_Laos_%E3%83%97%E3%83%BC%E3%82%B7%E3%83%BC%E3%81%AE%E4%B8%98_%E3%83%A9%E3%82%AA%E3%82%B9%E3%83%BB%E3%83%AB%E3%82%A2%E3%83%B3%E3%83%97%E3%83%A9%E3%83%90%E3%83%BC%E3%83%B3_DSCF6777.jpg/1920px-Phou_si_Luang_Prabang_Laos_%E3%83%97%E3%83%BC%E3%82%B7%E3%83%BC%E3%81%AE%E4%B8%98_%E3%83%A9%E3%82%AA%E3%82%B9%E3%83%BB%E3%83%AB%E3%82%A2%E3%83%B3%E3%83%97%E3%83%A9%E3%83%90%E3%83%BC%E3%83%B3_DSCF6777.jpg",
+    "file": "Phou_si_Luang_Prabang_Laos_プーシーの丘_ラオス・ルアンプラバーン_DSCF6777.jpg",
+    "artist": "松岡明芳",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Phou_si_Luang_Prabang_Laos_%E3%83%97%E3%83%BC%E3%82%B7%E3%83%BC%E3%81%AE%E4%B8%98_%E3%83%A9%E3%82%AA%E3%82%B9%E3%83%BB%E3%83%AB%E3%82%A2%E3%83%B3%E3%83%97%E3%83%A9%E3%83%90%E3%83%BC%E3%83%B3_DSCF6777.jpg"
+  },
+  "Baalbek": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Temple_of_Bacchus%2C_Baalbek%2C_Lebanon_%2849890013476%29.jpg/1920px-Temple_of_Bacchus%2C_Baalbek%2C_Lebanon_%2849890013476%29.jpg",
+    "file": "Temple_of_Bacchus,_Baalbek,_Lebanon_(49890013476).jpg",
+    "artist": "Lodo from Moscow, Russia",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Temple_of_Bacchus,_Baalbek,_Lebanon_(49890013476).jpg"
+  },
+  "Byblos": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Byblos_Libanon_2003.JPG",
+    "file": "Byblos_Libanon_2003.JPG",
+    "artist": "Orient at de.wikipedia",
+    "license": "CC BY-SA 2.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Byblos_Libanon_2003.JPG"
+  },
+  "Jeita_Grotto": null,
+  "Avenue_of_the_Baobabs": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Adansonia_grandidieri_Pat_Hooper.jpg",
+    "file": "Adansonia_grandidieri_Pat_Hooper.jpg",
+    "artist": "Pat Hooper from Chicago, IL, USA",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Adansonia_grandidieri_Pat_Hooper.jpg"
+  },
+  "Andasibe-Mantadia_National_Park": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Andasibe-Mantadia_National_Park_2013_24.jpg/1920px-Andasibe-Mantadia_National_Park_2013_24.jpg",
+    "file": "Andasibe-Mantadia_National_Park_2013_24.jpg",
+    "artist": "Smiley.toerist",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Andasibe-Mantadia_National_Park_2013_24.jpg"
+  },
+  "Tsingy_de_Bemaraha_Strict_Nature_Reserve": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Tsingy_de_Bemaraha_Strict_Nature_Reserve.jpg/1920px-Tsingy_de_Bemaraha_Strict_Nature_Reserve.jpg",
+    "file": "Tsingy_de_Bemaraha_Strict_Nature_Reserve.jpg",
+    "artist": "ASMaloney at English Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tsingy_de_Bemaraha_Strict_Nature_Reserve.jpg"
+  },
+  "Petronas_Towers": null,
+  "Batu_Caves": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Batu_Caves_stairs_2022-05.jpg/1920px-Batu_Caves_stairs_2022-05.jpg",
+    "file": "Batu_Caves_stairs_2022-05.jpg",
+    "artist": "Chainwit.",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Batu_Caves_stairs_2022-05.jpg"
+  },
+  "George_Town,_Penang": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Skyline_of_George_Town%2C_Penang_at_night_Nov2024-29-17.jpg/1920px-Skyline_of_George_Town%2C_Penang_at_night_Nov2024-29-17.jpg",
+    "file": "Skyline_of_George_Town,_Penang_at_night_Nov2024-29-17.jpg",
+    "artist": "HundenvonPenang",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Skyline_of_George_Town,_Penang_at_night_Nov2024-29-17.jpg"
+  },
+  "Baa_Atoll": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Baa_Atoll.png/1920px-Baa_Atoll.png",
+    "file": "Baa_Atoll.png",
+    "artist": "Map originally vector'ed by Hassan Waheed, Aabaadhuge of Thinadhoo island.. Note: This section of map was extracted and its text was romanized by Oblivious. Special assitance by Waddey and Zuru. helix84",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Baa_Atoll.png"
+  },
+  "North_Malé_Atoll": null,
+  "Malé": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Mal%C3%A9.jpg/1920px-Mal%C3%A9.jpg",
+    "file": "Malé.jpg",
+    "artist": "Shahee Ilyas",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Mal%C3%A9.jpg"
+  },
+  "Le_Morne_Brabant": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Le_Morne_Peninsula_in_Mauritius_%2853697779236%29.jpg/1920px-Le_Morne_Peninsula_in_Mauritius_%2853697779236%29.jpg",
+    "file": "Le_Morne_Peninsula_in_Mauritius_(53697779236).jpg",
+    "artist": "\"dronepicr\"",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Le_Morne_Peninsula_in_Mauritius_(53697779236).jpg"
+  },
+  "Chamarel": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/2006-10-02_Chamarel_Waterfalls.jpg/1920px-2006-10-02_Chamarel_Waterfalls.jpg",
+    "file": "2006-10-02_Chamarel_Waterfalls.jpg",
+    "artist": "Hansueli Krapf",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:2006-10-02_Chamarel_Waterfalls.jpg"
+  },
+  "Black_River_Gorges_National_Park": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Black_River_Gorges_National_Park_IMG_0912.jpg/1920px-Black_River_Gorges_National_Park_IMG_0912.jpg",
+    "file": "Black_River_Gorges_National_Park_IMG_0912.jpg",
+    "artist": "User 72622",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Black_River_Gorges_National_Park_IMG_0912.jpg"
+  },
+  "Chichen_Itza": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Chichen_Itza_3.jpg/1920px-Chichen_Itza_3.jpg",
+    "file": "Chichen_Itza_3.jpg",
+    "artist": "Daniel Schwen",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg"
+  },
+  "Tulum": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Tulum_2.jpg/1920px-Tulum_2.jpg",
+    "file": "Tulum_2.jpg",
+    "artist": "Popo le Chien",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulum_2.jpg"
+  },
+  "Cenote": null,
+  "Khongoryn_Els": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Khongoryn_Els_04.jpg/1920px-Khongoryn_Els_04.jpg",
+    "file": "Khongoryn_Els_04.jpg",
+    "artist": "Bernard Gagnon",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Khongoryn_Els_04.jpg"
+  },
+  "Gobi_Desert": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Gobi_Desert.jpg",
+    "file": "Gobi_Desert.jpg",
+    "artist": "Unknown",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Gobi_Desert.jpg"
+  },
+  "Yolyn_Am": null,
+  "Erg_Chebbi": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Merzouga_Dunes_2011.jpg/1920px-Merzouga_Dunes_2011.jpg",
+    "file": "Merzouga_Dunes_2011.jpg",
+    "artist": "Bjørn Christian Tørrissen",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Merzouga_Dunes_2011.jpg"
+  },
+  "Aït_Benhaddou": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Ksar_A%C3%AFt_Benhaddou%2C_Marocco_%28%D8%A3%D9%8A%D8%AA_%D8%A8%D9%86_%D8%AD%D8%AF%D9%88%D8%8C_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%2C_%E2%B4%B0%E2%B5%A2%E2%B5%9C_%E2%B5%83%E2%B4%B0%E2%B4%B7%E2%B4%B7%E2%B5%93%29.jpg/1920px-Ksar_A%C3%AFt_Benhaddou%2C_Marocco_%28%D8%A3%D9%8A%D8%AA_%D8%A8%D9%86_%D8%AD%D8%AF%D9%88%D8%8C_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%2C_%E2%B4%B0%E2%B5%A2%E2%B5%9C_%E2%B5%83%E2%B4%B0%E2%B4%B7%E2%B4%B7%E2%B5%93%29.jpg",
+    "file": "Ksar_Aït_Benhaddou,_Marocco_(أيت_بن_حدو،_المغرب,_ⴰⵢⵜ_ⵃⴰⴷⴷⵓ).jpg",
+    "artist": "Petar Milošević",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Ksar_A%C3%AFt_Benhaddou,_Marocco_(%D8%A3%D9%8A%D8%AA_%D8%A8%D9%86_%D8%AD%D8%AF%D9%88%D8%8C_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8,_%E2%B4%B0%E2%B5%A2%E2%B5%9C_%E2%B5%83%E2%B4%B0%E2%B4%B7%E2%B4%B7%E2%B5%93).jpg"
+  },
+  "Jemaa_el-Fnaa": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Djemaa_el_Fna.jpg/1920px-Djemaa_el_Fna.jpg",
+    "file": "Djemaa_el_Fna.jpg",
+    "artist": "Boris Macek",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Djemaa_el_Fna.jpg"
+  },
+  "Bagan": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Bagan%2C_Burma.jpg",
+    "file": "Bagan,_Burma.jpg",
+    "artist": "Corto Maltese 1999",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Bagan,_Burma.jpg"
+  },
+  "Inle_Lake": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Inle_Lake_%28Myanmar%29.jpg",
+    "file": "Inle_Lake_(Myanmar).jpg",
+    "artist": "Marc Veraart from Haarlem, Netherlands",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Inle_Lake_(Myanmar).jpg"
+  },
+  "Shwedagon_Pagoda": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Shwedagon_Pagoda_2017.jpg/1920px-Shwedagon_Pagoda_2017.jpg",
+    "file": "Shwedagon_Pagoda_2017.jpg",
+    "artist": "Bjørn Christian Tørrissen",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Shwedagon_Pagoda_2017.jpg"
+  },
+  "Deadvlei": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Dead_Vlei_4.jpg/1920px-Dead_Vlei_4.jpg",
+    "file": "Dead_Vlei_4.jpg",
+    "artist": "Ikiwaner",
+    "license": "GFDL 1.2",
+    "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Dead_Vlei_4.jpg"
+  },
+  "Sossusvlei": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Sossusvlei.jpg/1920px-Sossusvlei.jpg",
+    "file": "Sossusvlei.jpg",
+    "artist": "Ikiwaner",
+    "license": "GFDL 1.2",
+    "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Sossusvlei.jpg"
+  },
+  "Etosha_National_Park": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Dust_Cloud_in_Etosha_National_Park.jpg/1920px-Dust_Cloud_in_Etosha_National_Park.jpg",
+    "file": "Dust_Cloud_in_Etosha_National_Park.jpg",
+    "artist": "Yathin S Krishnappa",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Dust_Cloud_in_Etosha_National_Park.jpg"
+  },
+  "Annapurna_Massif": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Annapurna_Massif_Aerial_View.jpg/1920px-Annapurna_Massif_Aerial_View.jpg",
+    "file": "Annapurna_Massif_Aerial_View.jpg",
+    "artist": "Solundir",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Annapurna_Massif_Aerial_View.jpg"
+  },
+  "Pokhara": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Pokhara_Valley.jpg/1920px-Pokhara_Valley.jpg",
+    "file": "Pokhara_Valley.jpg",
+    "artist": "Utsab Raj Giri",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Pokhara_Valley.jpg"
+  },
+  "Kathmandu_Durbar_Square": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Basantapurpalace.JPG",
+    "file": "Basantapurpalace.JPG",
+    "artist": "Artha at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Basantapurpalace.JPG"
+  },
+  "Kinderdijk": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/KinderdijkMolens02.jpg",
+    "file": "KinderdijkMolens02.jpg",
+    "artist": "Lucas Hirschegger",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:KinderdijkMolens02.jpg"
+  },
+  "Zaanse_Schans": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Zaanstad_Zaanse_Schans_22.jpg/1920px-Zaanstad_Zaanse_Schans_22.jpg",
+    "file": "Zaanstad_Zaanse_Schans_22.jpg",
+    "artist": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Zaanstad_Zaanse_Schans_22.jpg"
+  },
+  "Keukenhof": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/26Y_1599_2.jpg/1920px-26Y_1599_2.jpg",
+    "file": "26Y_1599_2.jpg",
+    "artist": "Urdulife",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:26Y_1599_2.jpg"
+  },
+  "Milford_Sound": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Milford_Sound_%28New_Zealand%29.JPG/1920px-Milford_Sound_%28New_Zealand%29.JPG",
+    "file": "Milford_Sound_(New_Zealand).JPG",
+    "artist": "Maros M r a z (Maros)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Milford_Sound_(New_Zealand).JPG"
+  },
+  "Lake_Tekapo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/LakeTekapoNov242024_05.jpg/1920px-LakeTekapoNov242024_05.jpg",
+    "file": "LakeTekapoNov242024_05.jpg",
+    "artist": "Hagai Agmon-Snir حچاي اچمون-سنير חגי אגמון-שניר",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:LakeTekapoNov242024_05.jpg"
+  },
+  "Queenstown,_New_Zealand": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Queenstown_1_%288168013172%29.jpg/1920px-Queenstown_1_%288168013172%29.jpg",
+    "file": "Queenstown_1_(8168013172).jpg",
+    "artist": "Bernard Spragg. NZ from Christchurch, New Zealand",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Queenstown_1_(8168013172).jpg"
+  },
+  "Granada,_Nicaragua": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Nicaragua_2017-03-15_%2833978834325%29.jpg/1920px-Nicaragua_2017-03-15_%2833978834325%29.jpg",
+    "file": "Nicaragua_2017-03-15_(33978834325).jpg",
+    "artist": "Guillaume Baviere from Uppsala, Sweden",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Nicaragua_2017-03-15_(33978834325).jpg"
+  },
+  "Ometepe": null,
+  "Masaya_Volcano": null,
+  "Geirangerfjord": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Geirangerfjord_.jpg/1920px-Geirangerfjord_.jpg",
+    "file": "Geirangerfjord_.jpg",
+    "artist": "Andreas Trepte",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Geirangerfjord_.jpg"
+  },
+  "Preikestolen": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Lyse_Fjord_et_Preikestolen.jpg/1920px-Lyse_Fjord_et_Preikestolen.jpg",
+    "file": "Lyse_Fjord_et_Preikestolen.jpg",
+    "artist": "Clementp.fr",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Lyse_Fjord_et_Preikestolen.jpg"
+  },
+  "Bergen": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Bergen_panorama_at_night_-_panoramio_%281%29.jpg/1920px-Bergen_panorama_at_night_-_panoramio_%281%29.jpg",
+    "file": "Bergen_panorama_at_night_-_panoramio_(1).jpg",
+    "artist": "TomasEE",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Bergen_panorama_at_night_-_panoramio_(1).jpg"
+  },
+  "Wadi_Shab": null,
+  "Sultan_Qaboos_Grand_Mosque": null,
+  "Wahiba_Sands": null,
+  "Attabad_Lake": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Attabad.jpg/1920px-Attabad.jpg",
+    "file": "Attabad.jpg",
+    "artist": "Peracha1",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Attabad.jpg"
+  },
+  "Hunza_Valley": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Hunza_Valley_HDR.jpg/1920px-Hunza_Valley_HDR.jpg",
+    "file": "Hunza_Valley_HDR.jpg",
+    "artist": "FaizanAhmad",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Hunza_Valley_HDR.jpg"
+  },
+  "Karakoram_Highway": null,
+  "Guna_Yala": null,
+  "Panama_Canal": null,
+  "Casco_Viejo,_Panama": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Casco_Antiguo_%28San_Felipe%29_-_Pamama.jpg/1920px-Casco_Antiguo_%28San_Felipe%29_-_Pamama.jpg",
+    "file": "Casco_Antiguo_(San_Felipe)_-_Pamama.jpg",
+    "artist": "Garcia.dennis",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Casco_Antiguo_(San_Felipe)_-_Pamama.jpg"
+  },
+  "Sepik": null,
+  "Mount_Hagen": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Mt_Hagen_Cultural_Show_PNG_2008.jpg",
+    "file": "Mt_Hagen_Cultural_Show_PNG_2008.jpg",
+    "artist": "Jialiang Gao (peace-on-earth.org)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Mt_Hagen_Cultural_Show_PNG_2008.jpg"
+  },
+  "Tari,_Papua_New_Guinea": null,
+  "Machu_Picchu": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Machu_Picchu%2C_2023_%28012%29.jpg/1920px-Machu_Picchu%2C_2023_%28012%29.jpg",
+    "file": "Machu_Picchu,_2023_(012).jpg",
+    "artist": "Draceane",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_2023_(012).jpg"
+  },
+  "Sacred_Valley": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Urubamba_-_Valle_Sagrado_3.JPG/1920px-Urubamba_-_Valle_Sagrado_3.JPG",
+    "file": "Urubamba_-_Valle_Sagrado_3.JPG",
+    "artist": "Charles Gadbois",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Urubamba_-_Valle_Sagrado_3.JPG"
+  },
+  "Vinicunca": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Monta%C3%B1aarcoirisperuabanto.jpg/1920px-Monta%C3%B1aarcoirisperuabanto.jpg",
+    "file": "Montañaarcoirisperuabanto.jpg",
+    "artist": "Diego Aldrin Abanto Ricce",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Monta%C3%B1aarcoirisperuabanto.jpg"
+  },
+  "El_Nido,_Palawan": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/El_Nido_Bay_December_2018.jpg/1920px-El_Nido_Bay_December_2018.jpg",
+    "file": "El_Nido_Bay_December_2018.jpg",
+    "artist": "Kalithecat00",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:El_Nido_Bay_December_2018.jpg"
+  },
+  "Coron,_Palawan": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Coron_skyline_Tapyas_%28Coron%2C_Palwan%3B_03-16-2024%29.jpg/1920px-Coron_skyline_Tapyas_%28Coron%2C_Palwan%3B_03-16-2024%29.jpg",
+    "file": "Coron_skyline_Tapyas_(Coron,_Palwan;_03-16-2024).jpg",
+    "artist": "Patrickroque01",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Coron_skyline_Tapyas_(Coron,_Palwan;_03-16-2024).jpg"
+  },
+  "Puerto_Princesa_Subterranean_River_National_Park": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Puerto-Princesa_Subterranean_River_National_Park-112012.jpg/1920px-Puerto-Princesa_Subterranean_River_National_Park-112012.jpg",
+    "file": "Puerto-Princesa_Subterranean_River_National_Park-112012.jpg",
+    "artist": "Ron Van Oers",
+    "license": "CC BY-SA 3.0 igo",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Puerto-Princesa_Subterranean_River_National_Park-112012.jpg"
+  },
+  "Main_Square,_Kraków": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Sukiennice_and_Main_Market_Square_Krakow_Poland.JPG/1920px-Sukiennice_and_Main_Market_Square_Krakow_Poland.JPG",
+    "file": "Sukiennice_and_Main_Market_Square_Krakow_Poland.JPG",
+    "artist": "Jorge Lascar",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Sukiennice_and_Main_Market_Square_Krakow_Poland.JPG"
+  },
+  "Wieliczka_Salt_Mine": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/%CE%91%CE%BB%CE%B1%CF%84%CF%89%CF%81%CF%85%CF%87%CE%B5%CE%AF%CE%B1_%CE%92%CE%B9%CE%B5%CE%BB%CE%AF%CF%84%CF%83%CE%BA%CE%B1_5021.jpg/1920px-%CE%91%CE%BB%CE%B1%CF%84%CF%89%CF%81%CF%85%CF%87%CE%B5%CE%AF%CE%B1_%CE%92%CE%B9%CE%B5%CE%BB%CE%AF%CF%84%CF%83%CE%BA%CE%B1_5021.jpg",
+    "file": "Αλατωρυχεία_Βιελίτσκα_5021.jpg",
+    "artist": "C messier",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:%CE%91%CE%BB%CE%B1%CF%84%CF%89%CF%81%CF%85%CF%87%CE%B5%CE%AF%CE%B1_%CE%92%CE%B9%CE%B5%CE%BB%CE%AF%CF%84%CF%83%CE%BA%CE%B1_5021.jpg"
+  },
+  "Wawel_Castle": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Wawel_%284%29.jpg/1920px-Wawel_%284%29.jpg",
+    "file": "Wawel_(4).jpg",
+    "artist": "Monika Towiańska",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Wawel_(4).jpg"
+  },
+  "Pena_Palace": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Sintra_-_Palacio_da_Pena_%2820332995770%29.jpg/1920px-Sintra_-_Palacio_da_Pena_%2820332995770%29.jpg",
+    "file": "Sintra_-_Palacio_da_Pena_(20332995770).jpg",
+    "artist": "Singa Hitam",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Sintra_-_Palacio_da_Pena_(20332995770).jpg"
+  },
+  "Belém_Tower": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Torre_Bel%C3%A9m_April_2009-4a.jpg/1920px-Torre_Bel%C3%A9m_April_2009-4a.jpg",
+    "file": "Torre_Belém_April_2009-4a.jpg",
+    "artist": "Alvesgaspar",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Torre_Bel%C3%A9m_April_2009-4a.jpg"
+  },
+  "Ribeira_(Porto)": null,
+  "Museum_of_Islamic_Art,_Doha": null,
+  "Souq_Waqif": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Souq_Waqif%2C_Doha%2C_Catar%2C_2013-08-05%2C_DD_84.JPG/1920px-Souq_Waqif%2C_Doha%2C_Catar%2C_2013-08-05%2C_DD_84.JPG",
+    "file": "Souq_Waqif,_Doha,_Catar,_2013-08-05,_DD_84.JPG",
+    "artist": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Souq_Waqif,_Doha,_Catar,_2013-08-05,_DD_84.JPG"
+  },
+  "Khor_Al_Adaid": null,
+  "Pitons_(Saint_Lucia)": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Pitons-aerial.jpg",
+    "file": "Pitons-aerial.jpg",
+    "artist": "Caribbeandy",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Pitons-aerial.jpg"
+  },
+  "Marigot_Bay": null,
+  "Sulphur_Springs_(Saint_Lucia)": null,
+  "To_Sua_Ocean_Trench": null,
+  "Upolu": null,
+  "Savai'i": null,
+  "Hegra_(Mada'in_Salih)": null,
+  "AlUla": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Al_Ula_%286748577917%29.jpg/1920px-Al_Ula_%286748577917%29.jpg",
+    "file": "Al_Ula_(6748577917).jpg",
+    "artist": "Sammy Six",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Al_Ula_(6748577917).jpg"
+  },
+  "Elephant_Rock_(Saudi_Arabia)": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Elephant_rock%2C_Al-%27Ula.jpg/1920px-Elephant_rock%2C_Al-%27Ula.jpg",
+    "file": "Elephant_rock,_Al-'Ula.jpg",
+    "artist": "Uhooep",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Elephant_rock,_Al-%27Ula.jpg"
+  },
+  "Anse_Source_d'Argent": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/La_Digue_asv2024-10_img22_Union_Estate.jpg/1920px-La_Digue_asv2024-10_img22_Union_Estate.jpg",
+    "file": "La_Digue_asv2024-10_img22_Union_Estate.jpg",
+    "artist": "A.Savin",
+    "license": "FAL",
+    "licenseUrl": "http://artlibre.org/licence/lal/en",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:La_Digue_asv2024-10_img22_Union_Estate.jpg"
+  },
+  "Vallée_de_Mai": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Valle%C3%A9_de_mai2.jpg/1920px-Valle%C3%A9_de_mai2.jpg",
+    "file": "Valleé_de_mai2.jpg",
+    "artist": "Unknown",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Valle%C3%A9_de_mai2.jpg"
+  },
+  "La_Digue": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Luftbild_Insel_La_Digue_Seychellen.DNG_%2839617026111%29.jpg/1920px-Luftbild_Insel_La_Digue_Seychellen.DNG_%2839617026111%29.jpg",
+    "file": "Luftbild_Insel_La_Digue_Seychellen.DNG_(39617026111).jpg",
+    "artist": "dronepicr",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Luftbild_Insel_La_Digue_Seychellen.DNG_(39617026111).jpg"
+  },
+  "Gardens_by_the_Bay": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120712-02.jpg/1920px-Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120712-02.jpg",
+    "file": "Supertree_Grove,_Gardens_by_the_Bay,_Singapore_-_20120712-02.jpg",
+    "artist": "Shiny Things.",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Supertree_Grove,_Gardens_by_the_Bay,_Singapore_-_20120712-02.jpg"
+  },
+  "Marina_Bay_Sands": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Marina_Bay_Sands_%28I%29.jpg/1920px-Marina_Bay_Sands_%28I%29.jpg",
+    "file": "Marina_Bay_Sands_(I).jpg",
+    "artist": "This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images, but please mention me as the author and may send me a message. (สามารถใช้ภาพได้อิสระ แต่กรุณาใส่เครดิตผู้ถ่ายและอาจส่งข้อความบอกกล่าวด้วย) Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Marina_Bay_Sands_(I).jpg"
+  },
+  "Merlion": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Singapore_Skyline_2019-10.jpg/1920px-Singapore_Skyline_2019-10.jpg",
+    "file": "Singapore_Skyline_2019-10.jpg",
+    "artist": "Unwicked",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Singapore_Skyline_2019-10.jpg"
+  },
+  "Table_Mountain": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Table_Mountain_DanieVDM.jpg/1920px-Table_Mountain_DanieVDM.jpg",
+    "file": "Table_Mountain_DanieVDM.jpg",
+    "artist": "Danie van der Merwe from Cape Town, South Africa",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Table_Mountain_DanieVDM.jpg"
+  },
+  "Cape_of_Good_Hope": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Rt_dobre_nade%2C_najjugozapadnija_to%C4%8Dka_afri%C4%8Dkog_kontinenta.jpg/1920px-Rt_dobre_nade%2C_najjugozapadnija_to%C4%8Dka_afri%C4%8Dkog_kontinenta.jpg",
+    "file": "Rt_dobre_nade,_najjugozapadnija_točka_afričkog_kontinenta.jpg",
+    "artist": "August Dominus",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Rt_dobre_nade,_najjugozapadnija_to%C4%8Dka_afri%C4%8Dkog_kontinenta.jpg"
+  },
+  "Kruger_National_Park": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Kruger_Zebra.JPG/1920px-Kruger_Zebra.JPG",
+    "file": "Kruger_Zebra.JPG",
+    "artist": "Nithin bolar k",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Kruger_Zebra.JPG"
+  },
+  "Alhambra": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg/1920px-Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg",
+    "file": "Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg",
+    "artist": "Jebulon",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg"
+  },
+  "Plaza_de_España_(Seville)": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg/1920px-Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg",
+    "file": "Plaza_de_España_(Sevilla)_-_01.jpg",
+    "artist": "Carlos Delgado",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Plaza_de_Espa%C3%B1a_(Sevilla)_-_01.jpg"
+  },
+  "Mosque–Cathedral_of_Córdoba": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg/1920px-Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg",
+    "file": "Mezquita_de_Córdoba_desde_el_aire_(Córdoba,_España).jpg",
+    "artist": "Toni Castillo Quero",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Mezquita_de_C%C3%B3rdoba_desde_el_aire_(C%C3%B3rdoba,_Espa%C3%B1a).jpg"
+  },
+  "Sigiriya": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Sigiriya_%28141688197%29.jpeg/1920px-Sigiriya_%28141688197%29.jpeg",
+    "file": "Sigiriya_(141688197).jpeg",
+    "artist": "Wrobell",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Sigiriya_(141688197).jpeg"
+  },
+  "Nine_Arch_Bridge": null,
+  "Temple_of_the_Tooth": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/SL_Kandy_asv2020-01_img33_Sacred_Tooth_Temple.jpg/1920px-SL_Kandy_asv2020-01_img33_Sacred_Tooth_Temple.jpg",
+    "file": "SL_Kandy_asv2020-01_img33_Sacred_Tooth_Temple.jpg",
+    "artist": "A.Savin",
+    "license": "FAL",
+    "licenseUrl": "http://artlibre.org/licence/lal/en",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:SL_Kandy_asv2020-01_img33_Sacred_Tooth_Temple.jpg"
+  },
+  "Gamla_stan": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Gamla_stan_September_2014_01.jpg/1920px-Gamla_stan_September_2014_01.jpg",
+    "file": "Gamla_stan_September_2014_01.jpg",
+    "artist": "Arild Vågen",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Gamla_stan_September_2014_01.jpg"
+  },
+  "Stockholm_archipelago": null,
+  "Vasa_(ship)": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/The_Vasa_from_the_Bow.jpg/1920px-The_Vasa_from_the_Bow.jpg",
+    "file": "The_Vasa_from_the_Bow.jpg",
+    "artist": "JavierKohen",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Vasa_from_the_Bow.jpg"
+  },
+  "Taroko_National_Park": null,
+  "Jiufen": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/A-mei_Tea_House.jpg/1920px-A-mei_Tea_House.jpg",
+    "file": "A-mei_Tea_House.jpg",
+    "artist": "lumoplank",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:A-mei_Tea_House.jpg"
+  },
+  "Taipei_101": null,
+  "Serengeti_National_Park": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Serengeti-Landscape-2012.JPG/1920px-Serengeti-Landscape-2012.JPG",
+    "file": "Serengeti-Landscape-2012.JPG",
+    "artist": "Bjørn Christian Tørrissen",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Serengeti-Landscape-2012.JPG"
+  },
+  "Ngorongoro_Conservation_Area": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Ngorongoro-1001-2.jpg/1920px-Ngorongoro-1001-2.jpg",
+    "file": "Ngorongoro-1001-2.jpg",
+    "artist": "Grahampurse",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Ngorongoro-1001-2.jpg"
+  },
+  "Stone_Town": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Zanzibar_sultan_palace.jpg",
+    "file": "Zanzibar_sultan_palace.jpg",
+    "artist": "No machine-readable author provided. Mbz1 assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Zanzibar_sultan_palace.jpg"
+  },
+  "Sidi_Bou_Said": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Sidi_Chebaan.jpg/1920px-Sidi_Chebaan.jpg",
+    "file": "Sidi_Chebaan.jpg",
+    "artist": "Mohamed Moslem Mosbah",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Sidi_Chebaan.jpg"
+  },
+  "Amphitheatre_of_El_Jem": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/The_Amphitheatre_of_El_Jem%2C_built_around_AD_238_in_Thysdrus_in_Africa_Proconsularis%2C_the_estimated_capacity_is_35%2C000%2C_Tunisia_-_52717762494.jpg/1920px-The_Amphitheatre_of_El_Jem%2C_built_around_AD_238_in_Thysdrus_in_Africa_Proconsularis%2C_the_estimated_capacity_is_35%2C000%2C_Tunisia_-_52717762494.jpg",
+    "file": "The_Amphitheatre_of_El_Jem,_built_around_AD_238_in_Thysdrus_in_Africa_Proconsularis,_the_estimated_capacity_is_35,000,_Tunisia_-_52717762494.jpg",
+    "artist": "Carole Raddato",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Amphitheatre_of_El_Jem,_built_around_AD_238_in_Thysdrus_in_Africa_Proconsularis,_the_estimated_capacity_is_35,000,_Tunisia_-_52717762494.jpg"
+  },
+  "Carthage": null,
+  "Cappadocia": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Cappadocia_balloon_trip%2C_Ortahisar_Castle_%2811893715185%29.jpg/1920px-Cappadocia_balloon_trip%2C_Ortahisar_Castle_%2811893715185%29.jpg",
+    "file": "Cappadocia_balloon_trip,_Ortahisar_Castle_(11893715185).jpg",
+    "artist": "Arian Zwegers from Brussels, Belgium",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Cappadocia_balloon_trip,_Ortahisar_Castle_(11893715185).jpg"
+  },
+  "Hagia_Sophia": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Hagia_Sophia_%28228968325%29.jpeg/1920px-Hagia_Sophia_%28228968325%29.jpeg",
+    "file": "Hagia_Sophia_(228968325).jpeg",
+    "artist": "Adli Wahid",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_(228968325).jpeg"
+  },
+  "Pamukkale": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Pamukkale%2C_Denizli_2026_68.jpg/1920px-Pamukkale%2C_Denizli_2026_68.jpg",
+    "file": "Pamukkale,_Denizli_2026_68.jpg",
+    "artist": "Biologg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Pamukkale,_Denizli_2026_68.jpg"
+  },
+  "Burj_Khalifa": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg/1920px-Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg",
+    "file": "Burj_Khalifa_(worlds_tallest_building)_and_the_Dubai_skyline_(25781049892).jpg",
+    "artist": "imran shahabuddin",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Burj_Khalifa_(worlds_tallest_building)_and_the_Dubai_skyline_(25781049892).jpg"
+  },
+  "Sheikh_Zayed_Grand_Mosque": null,
+  "Dubai_Marina": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Dubai_Marina_Skyline.jpg/1920px-Dubai_Marina_Skyline.jpg",
+    "file": "Dubai_Marina_Skyline.jpg",
+    "artist": "Norlando Pobre",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Dubai_Marina_Skyline.jpg"
+  },
+  "Tower_Bridge": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Tower_Bridge_at_Dawn.jpg/1920px-Tower_Bridge_at_Dawn.jpg",
+    "file": "Tower_Bridge_at_Dawn.jpg",
+    "artist": "Fuzzypiggy",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_at_Dawn.jpg"
+  },
+  "Edinburgh_Castle": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Edinburgh_Castle_from_Esplanade_20211019.jpg/1920px-Edinburgh_Castle_from_Esplanade_20211019.jpg",
+    "file": "Edinburgh_Castle_from_Esplanade_20211019.jpg",
+    "artist": "Daniel Kraft",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_from_Esplanade_20211019.jpg"
+  },
+  "Glen_Coe": null,
+  "Grand_Canyon": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Canyon_River_Tree_%28165872763%29.jpeg/1920px-Canyon_River_Tree_%28165872763%29.jpeg",
+    "file": "Canyon_River_Tree_(165872763).jpeg",
+    "artist": "Lennart Sikkema",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Canyon_River_Tree_(165872763).jpeg"
+  },
+  "Antelope_Canyon": null,
+  "Monument_Valley": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Monument_Valley%2C_Utah%2C_USA_%2823611451292%29.jpg/1920px-Monument_Valley%2C_Utah%2C_USA_%2823611451292%29.jpg",
+    "file": "Monument_Valley,_Utah,_USA_(23611451292).jpg",
+    "artist": "Domenico Convertini",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Monument_Valley,_Utah,_USA_(23611451292).jpg"
+  },
+  "Colonia_del_Sacramento": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Basilica_del_Sanct%C3%ADsimo_Sacramento.jpg",
+    "file": "Basilica_del_Sanctísimo_Sacramento.jpg",
+    "artist": "JGHowes, photographer (Canon AE-1 camera).",
+    "license": "Attribution",
+    "licenseUrl": null,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Basilica_del_Sanct%C3%ADsimo_Sacramento.jpg"
+  },
+  "Punta_del_Este": null,
+  "Montevideo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/PALACIO_LEGISLATIVO_01.JPG",
+    "file": "PALACIO_LEGISLATIVO_01.JPG",
+    "artist": "Eduardo Ruggieri",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:PALACIO_LEGISLATIVO_01.JPG"
+  },
+  "Mount_Yasur": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Mount_Yasur_eruption_2006%2C_Tanna_Island%2C_Vanuatu%2C_VAN_0516.jpg/1920px-Mount_Yasur_eruption_2006%2C_Tanna_Island%2C_Vanuatu%2C_VAN_0516.jpg",
+    "file": "Mount_Yasur_eruption_2006,_Tanna_Island,_Vanuatu,_VAN_0516.jpg",
+    "artist": "Rolf Cosar",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Mount_Yasur_eruption_2006,_Tanna_Island,_Vanuatu,_VAN_0516.jpg"
+  },
+  "Port_Vila": null,
+  "Espiritu_Santo": null,
+  "Alofaaga_Blowholes": null,
+  "English_Harbour": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Antigua_Shirley%27s_Heights_English_Harbour.jpg/1920px-Antigua_Shirley%27s_Heights_English_Harbour.jpg",
+    "file": "Antigua_Shirley's_Heights_English_Harbour.jpg",
+    "artist": "Dr. Thomas Liptak",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Antigua_Shirley%27s_Heights_English_Harbour.jpg"
+  },
+  "Falmouth_Harbour": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Falmouth_Harbour%2C_Antigua.jpg/1920px-Falmouth_Harbour%2C_Antigua.jpg",
+    "file": "Falmouth_Harbour,_Antigua.jpg",
+    "artist": "Pi3.124",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Falmouth_Harbour,_Antigua.jpg"
+  },
+  "Dickenson_Bay": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Dickinson_bay_beach_antigua.jpg",
+    "file": "Dickinson_bay_beach_antigua.jpg",
+    "artist": "Paul Kowalow",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Dickinson_bay_beach_antigua.jpg"
+  },
+  "Nizwa_Fort": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Nizwa_%285%29.jpg/1920px-Nizwa_%285%29.jpg",
+    "file": "Nizwa_(5).jpg",
+    "artist": "Andries Oudshoorn",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Nizwa_(5).jpg"
+  },
+  "Jebel_Shams": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Jebel_Shams.jpg/1920px-Jebel_Shams.jpg",
+    "file": "Jebel_Shams.jpg",
+    "artist": "Andries Oudshoorn",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Jebel_Shams.jpg"
+  },
+  "Muttrah": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Aerial_view_of_the_coastline_of_Muttrah.jpg/1920px-Aerial_view_of_the_coastline_of_Muttrah.jpg",
+    "file": "Aerial_view_of_the_coastline_of_Muttrah.jpg",
+    "artist": "Izeberg007",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_coastline_of_Muttrah.jpg"
+  },
+  "Bahla_Fort": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Bahla_Fort.jpg/1920px-Bahla_Fort.jpg",
+    "file": "Bahla_Fort.jpg",
+    "artist": "Francisco Anzola",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Bahla_Fort.jpg"
+  },
+  "Apia": null,
+  "Lalomanu": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Lalomanu_Beach_-_Samoa.jpg/1920px-Lalomanu_Beach_-_Samoa.jpg",
+    "file": "Lalomanu_Beach_-_Samoa.jpg",
+    "artist": "Neil",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Lalomanu_Beach_-_Samoa.jpg"
+  },
+  "Manono_Island": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Manono.JPG/1920px-Manono.JPG",
+    "file": "Manono.JPG",
+    "artist": "NASA",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Manono.JPG"
+  }
+}

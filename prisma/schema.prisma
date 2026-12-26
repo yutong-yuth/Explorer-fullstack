@@ -1,0 +1,969 @@
+// Explore — travel & tour booking platform
+// PostgreSQL + Prisma
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ---------------------------------------------------------------------------
+// Auth (NextAuth / Auth.js compatible)
+// ---------------------------------------------------------------------------
+
+enum Role {
+  USER
+  STAFF
+  ADMIN
+  MANAGER
+  BOSS
+}
+
+model User {
+  id                       String    @id @default(uuid())
+  name                     String?
+  email                    String    @unique
+  emailVerified            DateTime?
+  image                    String?
+  password                 String? // bcrypt hash; null for OAuth-only accounts
+  role                     Role      @default(USER)
+  employee                 Employee?
+  phone                    String?
+  nationality              String?
+  city                     String?
+  dateOfBirth              DateTime?
+  gender                   String?
+  bio                      String?   @db.VarChar(240)
+  preferredLanguage        String?
+  telegramChatId           String?   @unique
+  /// Shown as "Connected as @name" (Telegram @username or the name on the Telegram account).
+  telegramDisplayName      String?
+  /// A connection the customer started on the website, waiting for them to press Start in the bot.
+  telegramPendingUsername  String? // lowercase, without @
+  telegramPendingPhone     String? // digits only, with country code
+  telegramPendingExpiresAt DateTime?
+
+  accounts                Account[]
+  sessions                Session[]
+  bookings                Booking[]
+  reviews                 Review[]
+  moderatedReviews        Review[]                 @relation("ReviewModerator")
+  favorites               Favorite[]
+  profilePhotos           ProfilePhoto[]
+  emailChangeVerification EmailChangeVerification?
+  telegramLinkCodes       TelegramLinkCode[]
+  telegramSupportThreads  TelegramSupportThread[]
+  staffLoginVerifications StaffLoginVerification[]
+  guideAssignmentsMade    TourGuideAssignment[]    @relation("GuideAssignmentAdmin")
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([role])
+  @@index([telegramPendingUsername])
+  @@index([telegramPendingPhone])
+}
+
+model Account {
+  id                String  @id @default(uuid())
+  userId            String
+  type              String
+  provider          String
+  providerAccountId String
+  refresh_token     String? @db.Text
+  access_token      String? @db.Text
+  expires_at        Int?
+  token_type        String?
+  scope             String?
+  id_token          String? @db.Text
+  session_state     String?
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([provider, providerAccountId])
+  @@index([userId])
+}
+
+model Session {
+  id           String   @id @default(uuid())
+  sessionToken String   @unique
+  userId       String
+  expires      DateTime
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+
+model VerificationToken {
+  identifier String
+  token      String   @unique
+  expires    DateTime
+
+  @@unique([identifier, token])
+}
+
+// ---------------------------------------------------------------------------
+// Catalog: Countries -> Destinations -> Tours
+// ---------------------------------------------------------------------------
+
+model Country {
+  id              String  @id @default(uuid())
+  name            String  @unique
+  slug            String  @unique
+  description     String  @db.Text
+  heroImage       String
+  continent       String?
+  regionId        String?
+  badge           String?
+  displayOrder    Int     @default(0)
+  currency        String?
+  language        String?
+  bestTimeToVisit String?
+  isActive        Boolean @default(true)
+
+  region       Region?       @relation(fields: [regionId], references: [id], onDelete: SetNull)
+  destinations Destination[]
+  tours        Tour[]
+  tourGuides   TourGuide[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([slug])
+  @@index([isActive])
+  @@index([regionId, displayOrder])
+}
+
+model Region {
+  id           String    @id @default(uuid())
+  name         String    @unique
+  slug         String    @unique
+  description  String?   @db.Text
+  displayOrder Int       @default(0)
+  countries    Country[]
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+
+  @@index([displayOrder])
+}
+
+model Destination {
+  id          String   @id @default(uuid())
+  name        String
+  slug        String   @unique
+  description String   @db.Text
+  heroImage   String
+  attractions String[] @default([])
+  isActive    Boolean  @default(true)
+
+  countryId String
+  country   Country @relation(fields: [countryId], references: [id], onDelete: Cascade)
+
+  tours Tour[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([slug])
+  @@index([countryId])
+  @@index([isActive])
+}
+
+enum TourType {
+  ADVENTURE
+  CULTURAL
+  BEACH
+  WILDLIFE
+  CITY
+  CRUISE
+  FOOD
+  LUXURY
+  FAMILY
+  TREKKING
+}
+
+enum TourStatus {
+  DRAFT
+  PUBLISHED
+  ARCHIVED
+}
+
+model Tour {
+  id           String     @id @default(uuid())
+  title        String
+  slug         String     @unique
+  summary      String
+  description  String     @db.Text
+  durationDays Int
+  price        Int // stored in cents (USD)
+  maxTravelers Int        @default(20)
+  tourType     TourType   @default(CULTURAL)
+  status       TourStatus @default(DRAFT)
+  meetingPoint String     @db.Text
+  included     String[]   @default([])
+  excluded     String[]   @default([])
+  isFeatured   Boolean    @default(false)
+
+  countryId     String
+  country       Country     @relation(fields: [countryId], references: [id], onDelete: Cascade)
+  destinationId String
+  destination   Destination @relation(fields: [destinationId], references: [id], onDelete: Cascade)
+
+  images      TourImage[]
+  itinerary   ItineraryItem[]
+  tourDates   TourDate[]
+  bookings    Booking[]
+  reviews     Review[]
+  favoritedBy Favorite[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([slug])
+  @@index([destinationId])
+  @@index([countryId])
+  @@index([status])
+  @@index([tourType])
+  @@index([price])
+}
+
+model TourImage {
+  id       String  @id @default(uuid())
+  tourId   String
+  url      String
+  alt      String  @default("")
+  isMain   Boolean @default(false)
+  position Int     @default(0)
+
+  tour Tour @relation(fields: [tourId], references: [id], onDelete: Cascade)
+
+  createdAt DateTime @default(now())
+
+  @@index([tourId])
+}
+
+model ItineraryItem {
+  id          String @id @default(uuid())
+  tourId      String
+  dayNumber   Int
+  title       String
+  description String @db.Text
+
+  tour Tour @relation(fields: [tourId], references: [id], onDelete: Cascade)
+
+  @@unique([tourId, dayNumber])
+  @@index([tourId])
+}
+
+model TourDate {
+  id             String    @id @default(uuid())
+  tourId         String
+  startDate      DateTime
+  endDate        DateTime
+  availableSlots Int
+  bookedSlots    Int       @default(0)
+  specialPrice   Int? // overrides Tour.price when set (cents)
+  /// When the special price stops applying. Null = until departure. Cleared automatically once passed.
+  discountEndsAt DateTime?
+  isDisabled     Boolean   @default(false)
+
+  tour             Tour                  @relation(fields: [tourId], references: [id], onDelete: Cascade)
+  bookings         Booking[]
+  guideAssignments TourGuideAssignment[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([tourId])
+  @@index([startDate])
+  @@index([discountEndsAt])
+}
+
+// ---------------------------------------------------------------------------
+// Bookings
+// ---------------------------------------------------------------------------
+
+enum BookingStatus {
+  PENDING
+  CONFIRMED
+  CANCELLED
+  COMPLETED
+}
+
+enum PaymentStatus {
+  UNPAID
+  PAID
+  REFUNDED
+}
+
+enum PaymentProvider {
+  ABA_PAYWAY
+  PAYPAL
+  BAKONG_MANUAL
+  BAKONG_KHQR
+}
+
+enum PaymentAttemptStatus {
+  PENDING
+  APPROVED
+  FAILED
+  CANCELLED
+}
+
+model Booking {
+  id        String @id @default(uuid())
+  reference String @unique
+
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  tourId String
+  tour   Tour   @relation(fields: [tourId], references: [id])
+
+  tourDateId String
+  tourDate   TourDate @relation(fields: [tourDateId], references: [id])
+
+  travelers      Int
+  pricePerPerson Int // cents, snapshot at time of booking
+  totalPrice     Int // cents
+
+  status                BookingStatus @default(PENDING)
+  paymentStatus         PaymentStatus @default(UNPAID)
+  telegramInvoiceSentAt DateTime?
+
+  contactEmail String
+  contactPhone String?
+  notes        String? @db.Text
+
+  travelerDetails      BookingTraveler[]
+  review               Review?
+  paymentAttempts      PaymentAttempt[]
+  telegramInvoiceCodes TelegramInvoiceCode[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([userId])
+  @@index([tourId])
+  @@index([tourDateId])
+  @@index([status])
+  @@index([paymentStatus])
+  @@index([reference])
+}
+
+model PaymentAttempt {
+  id                           String               @id @default(uuid())
+  bookingId                    String
+  activeBookingId              String?              @unique
+  provider                     PaymentProvider
+  providerTransactionId        String               @unique
+  customerTransactionReference String?
+  amount                       Int
+  currency                     String               @default("USD")
+  status                       PaymentAttemptStatus @default(PENDING)
+  qrPayload                    String?              @db.Text
+  expiresAt                    DateTime?
+  createdAt                    DateTime             @default(now())
+  updatedAt                    DateTime             @updatedAt
+
+  booking Booking @relation(fields: [bookingId], references: [id], onDelete: Cascade)
+
+  @@index([bookingId])
+  @@index([provider, status])
+}
+
+model BookingTraveler {
+  id          String  @id @default(uuid())
+  bookingId   String
+  fullName    String
+  email       String?
+  phone       String?
+  nationality String?
+
+  booking Booking @relation(fields: [bookingId], references: [id], onDelete: Cascade)
+
+  @@index([bookingId])
+}
+
+model ContactMessage {
+  id        String   @id @default(uuid())
+  name      String
+  email     String
+  subject   String
+  message   String   @db.Text
+  status    String   @default("NEW")
+  createdAt DateTime @default(now())
+
+  @@index([status])
+  @@index([createdAt])
+}
+
+enum TelegramSupportStatus {
+  OPEN
+  RESOLVED
+}
+
+enum TelegramSupportSender {
+  CUSTOMER
+  ADMIN
+}
+
+model TelegramLinkCode {
+  id         String    @id @default(uuid())
+  userId     String
+  codeHash   String    @unique
+  expiresAt  DateTime
+  consumedAt DateTime?
+  createdAt  DateTime  @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, expiresAt])
+}
+
+model TelegramInvoiceCode {
+  id         String    @id @default(uuid())
+  bookingId  String
+  codeHash   String    @unique
+  expiresAt  DateTime
+  consumedAt DateTime?
+  createdAt  DateTime  @default(now())
+
+  booking Booking @relation(fields: [bookingId], references: [id], onDelete: Cascade)
+
+  @@index([bookingId, expiresAt])
+}
+
+model TelegramSupportThread {
+  id        String                @id @default(uuid())
+  userId    String
+  status    TelegramSupportStatus @default(OPEN)
+  createdAt DateTime              @default(now())
+  updatedAt DateTime              @updatedAt
+
+  user     User                     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  messages TelegramSupportMessage[]
+
+  @@index([status, updatedAt])
+  @@index([userId, status])
+}
+
+model TelegramSupportMessage {
+  id                String                     @id @default(uuid())
+  threadId          String
+  sender            TelegramSupportSender
+  kind              TelegramSupportMessageKind @default(TEXT)
+  /// Text, or the caption of a photo (may be empty).
+  content           String                     @db.Text
+  /// Photos and voice notes stay on Telegram's servers; admins view them through /api/admin/telegram/media/[id].
+  telegramFileId    String?
+  mediaMime         String?
+  mediaDuration     Int? /// seconds (voice)
+  mediaWidth        Int? /// pixels (photo)
+  mediaHeight       Int?
+  telegramMessageId String?                    @unique
+  telegramDelivered Boolean                    @default(false)
+  createdAt         DateTime                   @default(now())
+
+  thread TelegramSupportThread @relation(fields: [threadId], references: [id], onDelete: Cascade)
+
+  @@index([threadId, createdAt])
+}
+
+enum TelegramSupportMessageKind {
+  TEXT
+  PHOTO
+  VOICE
+}
+
+enum StaffLoginStatus {
+  PENDING
+  APPROVED
+  REJECTED
+  EXPIRED
+}
+
+/// Every staff (non-customer) login must be approved on Telegram before the
+/// admin area opens. The security photo is sent straight to Telegram and never stored.
+model StaffLoginVerification {
+  id     String           @id @default(uuid())
+  userId String
+  user   User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+  status StaffLoginStatus @default(PENDING)
+
+  /// When the login stops waiting for approval (1.5 minutes after sign-in).
+  expiresAt   DateTime
+  /// When the browser sent the photo/location and the Telegram alert went out.
+  submittedAt DateTime?
+
+  ipAddress       String?
+  userAgent       String? @db.Text
+  latitude        Float?
+  longitude       Float?
+  accuracyMeters  Float?
+  cameraBlocked   Boolean @default(false)
+  locationBlocked Boolean @default(false)
+
+  /// Telegram chats allowed to approve or reject (comma-separated chat ids).
+  approverChatIds String    @default("")
+  /// Who decided, as shown on Telegram ("@name"), and when.
+  decidedBy       String?
+  decidedAt       DateTime?
+
+  createdAt DateTime @default(now())
+
+  @@index([userId, createdAt])
+}
+
+model EmailChangeVerification {
+  id        String   @id @default(uuid())
+  userId    String   @unique
+  email     String
+  tokenHash String   @unique
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([expiresAt])
+}
+
+// ---------------------------------------------------------------------------
+// Reviews & Favorites
+// ---------------------------------------------------------------------------
+
+enum ReviewStatus {
+  PENDING
+  APPROVED
+  REJECTED
+}
+
+model Review {
+  id      String       @id @default(uuid())
+  rating  Int // 1-5
+  title   String       @default("")
+  comment String       @db.Text
+  status  ReviewStatus @default(PENDING)
+
+  consentToPublish Boolean   @default(false)
+  displayName      String?
+  showCountry      Boolean   @default(false)
+  moderationNote   String?   @db.Text
+  reviewedAt       DateTime?
+
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  tourId String?
+  tour   Tour?   @relation(fields: [tourId], references: [id], onDelete: SetNull)
+
+  bookingId String?  @unique
+  booking   Booking? @relation(fields: [bookingId], references: [id], onDelete: SetNull)
+
+  reviewedById String?
+  reviewedBy   User?   @relation("ReviewModerator", fields: [reviewedById], references: [id], onDelete: SetNull)
+
+  isPublished Boolean @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([userId, tourId])
+  @@index([tourId])
+  @@index([userId, createdAt])
+  @@index([status, consentToPublish, createdAt])
+  @@index([rating])
+}
+
+model Favorite {
+  id     String @id @default(uuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  tourId String
+  tour   Tour   @relation(fields: [tourId], references: [id], onDelete: Cascade)
+
+  createdAt DateTime @default(now())
+
+  @@unique([userId, tourId])
+  @@index([userId])
+}
+
+// ---------------------------------------------------------------------------
+// Travel guides, articles, and newsletter
+// ---------------------------------------------------------------------------
+
+enum TravelArticleStatus {
+  DRAFT
+  PUBLISHED
+  ARCHIVED
+}
+
+enum TourGuideType {
+  LOCAL
+  INTERNATIONAL
+}
+
+enum TourGuideStatus {
+  PENDING_VERIFICATION
+  ACTIVE
+  INACTIVE
+}
+
+enum TourGuideAssignmentStatus {
+  ACTIVE
+  REPLACED
+  CANCELLED
+}
+
+model TravelCategory {
+  id          String          @id @default(uuid())
+  name        String          @unique
+  slug        String          @unique
+  description String          @db.Text
+  imageUrl    String
+  isActive    Boolean         @default(true)
+  articles    TravelArticle[]
+  createdAt   DateTime        @default(now())
+  updatedAt   DateTime        @updatedAt
+
+  @@index([isActive])
+}
+
+model TravelArticle {
+  id             String              @id @default(uuid())
+  title          String
+  slug           String              @unique
+  summary        String              @db.Text
+  content        String              @db.Text
+  coverImage     String
+  readingMinutes Int                 @default(5)
+  isFeatured     Boolean             @default(false)
+  status         TravelArticleStatus @default(DRAFT)
+  publishedAt    DateTime?
+  categoryId     String
+  category       TravelCategory      @relation(fields: [categoryId], references: [id], onDelete: Restrict)
+  createdAt      DateTime            @default(now())
+  updatedAt      DateTime            @updatedAt
+
+  @@index([status, publishedAt])
+  @@index([categoryId, status])
+  @@index([isFeatured, status])
+}
+
+model TourGuide {
+  id              String                @id @default(uuid())
+  slug            String                @unique
+  name            String
+  profileImage    String
+  guideType       TourGuideType
+  nationality     String
+  countryId       String
+  country         Country               @relation(fields: [countryId], references: [id], onDelete: Restrict)
+  city            String
+  languages       String[]              @default([])
+  yearsExperience Int
+  specialization  String
+  biography       String                @db.Text
+  email           String?
+  phone           String?
+  status          TourGuideStatus       @default(PENDING_VERIFICATION)
+  isVerified      Boolean               @default(false)
+  assignments     TourGuideAssignment[]
+  createdAt       DateTime              @default(now())
+  updatedAt       DateTime              @updatedAt
+
+  @@index([countryId, status, isVerified])
+  @@index([status, isVerified])
+}
+
+model TourGuideAssignment {
+  id           String                    @id @default(uuid())
+  tourDateId   String
+  tourDate     TourDate                  @relation(fields: [tourDateId], references: [id], onDelete: Restrict)
+  guideId      String
+  guide        TourGuide                 @relation(fields: [guideId], references: [id], onDelete: Restrict)
+  status       TourGuideAssignmentStatus @default(ACTIVE)
+  assignedAt   DateTime                  @default(now())
+  unassignedAt DateTime?
+  assignedById String?
+  assignedBy   User?                     @relation("GuideAssignmentAdmin", fields: [assignedById], references: [id], onDelete: SetNull)
+
+  @@index([tourDateId, status])
+  @@index([guideId, status])
+}
+
+model NewsletterSubscriber {
+  id           String   @id @default(uuid())
+  email        String   @unique
+  subscribedAt DateTime @default(now())
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+// ---------------------------------------------------------------------------
+// Site settings (singleton row, id = "default")
+// ---------------------------------------------------------------------------
+
+model SiteSettings {
+  id               String   @id @default("default")
+  dealsEnabled     Boolean  @default(true)
+  dealsMinDiscount Int      @default(25) // percent
+  dealsMaxDiscount Int      @default(50) // percent
+  dealsLimit       Int      @default(8)
+  /// Attendance: when work starts/ends ("HH:mm", local time) and which weekdays are work days (0 = Sunday).
+  workStartTime    String   @default("08:00")
+  workEndTime      String   @default("17:00")
+  workDays         String   @default("1,2,3,4,5")
+  updatedAt        DateTime @updatedAt
+}
+
+// Uploaded photos (profile, tour guide, team) stored in the database itself, so uploads
+// work on hosts without a writable disk such as Vercel. Served by /api/images/[id].
+// Used whenever Cloudinary isn't configured (see lib/storage.ts).
+model StoredImage {
+  id          String   @id @default(uuid())
+  contentType String
+  data        Bytes
+  size        Int
+  /// "profiles/<userId>", "guides" or "team": who may delete it.
+  folder      String
+  createdAt   DateTime @default(now())
+
+  @@index([folder])
+}
+
+// Every profile photo a user has uploaded; User.image points at the current one.
+model ProfilePhoto {
+  id        String   @id @default(uuid())
+  userId    String
+  url       String
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, url])
+  @@index([userId, createdAt])
+}
+
+// ---------------------------------------------------------------------------
+// About page: mentors and team (managed in /admin/team)
+// ---------------------------------------------------------------------------
+
+enum TeamGroup {
+  MENTOR
+  TEAM
+}
+
+model TeamMember {
+  id           String    @id @default(uuid())
+  name         String
+  role         String
+  group        TeamGroup @default(TEAM)
+  photo        String
+  bio          String?   @db.VarChar(300)
+  facebookUrl  String?
+  instagramUrl String?
+  linkedinUrl  String?
+  telegramUrl  String?
+  xUrl         String?
+  websiteUrl   String?
+  displayOrder Int       @default(0)
+  isActive     Boolean   @default(true)
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+
+  @@index([isActive, group, displayOrder])
+}
+
+// ---------------------------------------------------------------------------
+// Staff, permissions and payroll
+// ---------------------------------------------------------------------------
+
+/// What a staff role may do in one admin area. BOSS is never limited and has no rows.
+model RolePermission {
+  id        String   @id @default(uuid())
+  role      Role
+  resource  String
+  canView   Boolean  @default(false)
+  canEdit   Boolean  @default(false)
+  canDelete Boolean  @default(false)
+  updatedAt DateTime @updatedAt
+
+  @@unique([role, resource])
+}
+
+enum EmployeeStatus {
+  ACTIVE
+  ON_LEAVE
+  LEFT
+}
+
+enum EmploymentType {
+  FULL_TIME
+  PART_TIME
+  CONTRACT
+  INTERN
+}
+
+model Employee {
+  id             String         @id @default(uuid())
+  /// Staff number printed on the ID card (EXP-0001).
+  employeeNo     Int            @unique @default(autoincrement())
+  /// Secret in the card's QR code. Reissuing the card replaces it, so old cards stop working.
+  cardToken      String         @unique @default(dbgenerated("gen_random_uuid()::text"))
+  fullName       String
+  position       String
+  department     String
+  email          String?
+  phone          String?
+  startDate      DateTime
+  /// Contract end or last working day. Empty while the job is open-ended.
+  endDate        DateTime?
+  employmentType EmploymentType @default(FULL_TIME)
+  status         EmployeeStatus @default(ACTIVE)
+
+  /// Line manager. Cleared automatically if that employee record is deleted.
+  managerId      String?
+  manager        Employee?  @relation("EmployeeManager", fields: [managerId], references: [id], onDelete: SetNull)
+  reports        Employee[] @relation("EmployeeManager")
+  baseSalary     Int        @default(0) // cents per month
+  /// Work-login password the Boss issued, encrypted with AUTH_SECRET. Shown to the Boss only
+  /// while it still matches the account (once staff change it, it is personal and hidden).
+  issuedPassword String?
+  notes          String?    @db.Text
+
+  userId String? @unique
+  user   User?   @relation(fields: [userId], references: [id], onDelete: SetNull)
+
+  salaryPayments SalaryPayment[]
+  leaveRequests  LeaveRequest[]
+  attendance     Attendance[]
+  createdAt      DateTime        @default(now())
+  updatedAt      DateTime        @updatedAt
+
+  @@index([status])
+  @@index([managerId])
+}
+
+enum SalaryStatus {
+  PENDING
+  PAID
+}
+
+model SalaryPayment {
+  id          String       @id @default(uuid())
+  employeeId  String
+  employee    Employee     @relation(fields: [employeeId], references: [id], onDelete: Cascade)
+  periodYear  Int
+  periodMonth Int // 1-12
+  baseSalary  Int // cents
+  bonus       Int          @default(0)
+  deduction   Int          @default(0)
+  netPay      Int
+  status      SalaryStatus @default(PENDING)
+  paidAt      DateTime?
+  note        String?
+  createdAt   DateTime     @default(now())
+  updatedAt   DateTime     @updatedAt
+
+  @@unique([employeeId, periodYear, periodMonth])
+  @@index([periodYear, periodMonth])
+}
+
+// ---------------------------------------------------------------------------
+// Time off
+// ---------------------------------------------------------------------------
+
+enum LeaveType {
+  ANNUAL
+  SICK
+  PERSONAL
+  EMERGENCY
+  OTHER
+}
+
+enum LeaveStatus {
+  PENDING
+  APPROVED
+  DECLINED
+  CANCELLED
+}
+
+model LeaveRequest {
+  id           String      @id @default(uuid())
+  employeeId   String
+  employee     Employee    @relation(fields: [employeeId], references: [id], onDelete: Cascade)
+  type         LeaveType
+  startDate    DateTime    @db.Date
+  endDate      DateTime    @db.Date
+  /// First day back at work.
+  returnDate   DateTime    @db.Date
+  reason       String      @db.Text
+  status       LeaveStatus @default(PENDING)
+  reviewerName String?
+  reviewNote   String?
+  reviewedAt   DateTime?
+  createdAt    DateTime    @default(now())
+  updatedAt    DateTime    @updatedAt
+
+  @@index([employeeId])
+  @@index([status])
+  @@index([startDate, endDate])
+}
+
+// ---------------------------------------------------------------------------
+// Attendance
+// ---------------------------------------------------------------------------
+
+/// One row per employee per work day: card-scan check-in/out and any "running late" warning.
+model Attendance {
+  id                String    @id @default(uuid())
+  employeeId        String
+  employee          Employee  @relation(fields: [employeeId], references: [id], onDelete: Cascade)
+  /// The local work day this row is for.
+  day               DateTime  @db.Date
+  checkInAt         DateTime?
+  checkOutAt        DateTime?
+  /// "I'll be late": 5, 15 or 30 minutes, sent by the employee.
+  lateNoticeMinutes Int?
+  lateNoticeReason  String?
+  lateNoticeAt      DateTime?
+  /// Set when a Boss/Manager corrects the times by hand.
+  note              String?
+  editedByName      String?
+  createdAt         DateTime  @default(now())
+  updatedAt         DateTime  @updatedAt
+
+  @@unique([employeeId, day])
+  @@index([day])
+}
+
+// ---------------------------------------------------------------------------
+// Recycle bin
+// ---------------------------------------------------------------------------
+
+/// Something deleted in the admin area, kept so the Boss can restore it. `snapshot` holds the
+/// deleted rows (and everything deleted with them) exactly as they were, ids included.
+model DeletedItem {
+  id            String   @id @default(uuid())
+  /// tour, country, destination, tourDate, review, employee, leave, salary, teamMember
+  kind          String
+  /// What it was called, e.g. the tour title or "Namkea (EXP-0003)".
+  label         String
+  /// One line of context, e.g. "Cambodia · Siem Reap".
+  detail        String?
+  /// What else was deleted with it, e.g. "3 photos, 6 departure dates".
+  summary       String?
+  snapshot      Json
+  /// Kept as plain text (no foreign key) so the record survives if that account is removed.
+  deletedById   String?
+  deletedByName String
+  deletedAt     DateTime @default(now())
+
+  @@index([deletedAt])
+  @@index([kind])
+}

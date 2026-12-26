@@ -1,0 +1,47 @@
+
+# Dependencies
+/node_modules
+
+# Next.js
+/.next/
+/next-dev/
+/out/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Build output
+/dist
+/build
+# Old local uploads (new uploads go to Cloudinary). Only the photos the database
+# still uses are kept in git, so the hosted site can show them.
+/public/images/uploads/guides/*
+/public/images/uploads/team/*
+!/public/images/uploads/guides/a74bd6c0-1754-4676-b4f3-2fef29d69930.png
+!/public/images/uploads/team/3f0838ea-9963-47d1-b29e-2812ced3d503.jpg
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# TypeScript
+*.tsbuildinfo
+
+# Local database backups
+*.sql
+# ...but Prisma migrations are code, not backups.
+!/prisma/migrations/**/*.sql
+*.dump
+*.backup
+
+# Prisma local development migrations
+/prisma/migrations/dev
+
+# Original (uncompressed, 4K) videos: kept locally only. The compressed copies in
+# public/videos/ are small enough for GitHub and are what the site uses.
+/public/videos/_original/
